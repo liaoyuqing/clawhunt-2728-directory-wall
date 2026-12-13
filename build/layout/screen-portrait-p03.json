@@ -1,0 +1,1115 @@
+{
+ "w": 1080,
+ "h": 1920,
+ "bleed": 0.0,
+ "texts": [
+  {
+   "lines": [
+    "会员空间平台"
+   ],
+   "text": "会员空间平台",
+   "box": [
+    48,
+    34,
+    500,
+    44
+   ],
+   "size": 30,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": "brand"
+  },
+  {
+   "lines": [
+    "会员企业名录 · 数字屏"
+   ],
+   "text": "会员企业名录 · 数字屏",
+   "box": [
+    48,
+    96,
+    760,
+    40
+   ],
+   "size": 22,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": "title"
+  },
+  {
+   "lines": [
+    "竖屏 1080 × 1920 · 第 3 / 7 页"
+   ],
+   "text": "竖屏 1080 × 1920 · 第 3 / 7 页",
+   "box": [
+    48,
+    142,
+    760,
+    30
+   ],
+   "size": 17,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": "pager"
+  },
+  {
+   "lines": [
+    "共 100 家会员企业 · 每页上限 15 家 · 12 秒自动轮播"
+   ],
+   "text": "共 100 家会员企业 · 每页上限 15 家 · 12 秒自动轮播",
+   "box": [
+    48,
+    203,
+    712.8,
+    30
+   ],
+   "size": 17,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "rule"
+  },
+  {
+   "lines": [
+    "本页 15 家"
+   ],
+   "text": "本页 15 家",
+   "box": [
+    760,
+    204,
+    256,
+    28
+   ],
+   "size": 17,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "pagecount"
+  },
+  {
+   "lines": [
+    "陶丘（虚构）细胞",
+    "治疗生物医药工作室"
+   ],
+   "text": "陶丘（虚构）细胞治疗生物医药工作室",
+   "box": [
+    68.0,
+    323.84,
+    282.6667,
+    62.48
+   ],
+   "size": 24,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F04 · B 区",
+    "生物医药"
+   ],
+   "text": "F04 · B 区生物医药",
+   "box": [
+    68.0,
+    394.32,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#031"
+   ],
+   "text": "#031",
+   "box": [
+    280.6667,
+    276.0,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "霁溪医药"
+   ],
+   "text": "霁溪医药",
+   "box": [
+    400.6667,
+    333.92,
+    282.6667,
+    42.32
+   ],
+   "size": 32,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F04 · C 区",
+    "生物医药"
+   ],
+   "text": "F04 · C 区生物医药",
+   "box": [
+    400.6667,
+    384.24,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#032"
+   ],
+   "text": "#032",
+   "box": [
+    613.3333,
+    276.0,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "屿光（虚构）生物医药",
+    "细胞治疗股份有限公司"
+   ],
+   "text": "屿光（虚构）生物医药细胞治疗股份有限公司",
+   "box": [
+    733.3333,
+    323.84,
+    282.6667,
+    62.48
+   ],
+   "size": 24,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F05 · B 区",
+    "生物医药"
+   ],
+   "text": "F05 · B 区生物医药",
+   "box": [
+    733.3333,
+    394.32,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#033"
+   ],
+   "text": "#033",
+   "box": [
+    946.0,
+    276.0,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "汀序健康医药研究院"
+   ],
+   "text": "汀序健康医药研究院",
+   "box": [
+    68.0,
+    594.84,
+    282.6667,
+    37.28
+   ],
+   "size": 28,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F06 · B 区",
+    "生物医药"
+   ],
+   "text": "F06 · B 区生物医药",
+   "box": [
+    68.0,
+    640.12,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#034"
+   ],
+   "text": "#034",
+   "box": [
+    280.6667,
+    534.4,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "霁川（虚构）细胞治疗",
+    "生物医药股份有限公司"
+   ],
+   "text": "霁川（虚构）细胞治疗生物医药股份有限公司",
+   "box": [
+    400.6667,
+    582.24,
+    282.6667,
+    62.48
+   ],
+   "size": 24,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F07 · B 区",
+    "生物医药"
+   ],
+   "text": "F07 · B 区生物医药",
+   "box": [
+    400.6667,
+    652.72,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#035"
+   ],
+   "text": "#035",
+   "box": [
+    613.3333,
+    534.4,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "霁溪社"
+   ],
+   "text": "霁溪社",
+   "box": [
+    733.3333,
+    592.32,
+    282.6667,
+    42.32
+   ],
+   "size": 32,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F07 · B 区",
+    "生物医药"
+   ],
+   "text": "F07 · B 区生物医药",
+   "box": [
+    733.3333,
+    642.64,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#036"
+   ],
+   "text": "#036",
+   "box": [
+    946.0,
+    534.4,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "弦野生物医药健康有限公司"
+   ],
+   "text": "弦野生物医药健康有限公司",
+   "box": [
+    68.0,
+    857.65,
+    282.6667,
+    28.46
+   ],
+   "size": 21,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · A 区",
+    "生物医药"
+   ],
+   "text": "F08 · A 区生物医药",
+   "box": [
+    68.0,
+    894.11,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#037"
+   ],
+   "text": "#037",
+   "box": [
+    280.6667,
+    792.8,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "拾屿（虚构）生",
+    "物检测有限公司"
+   ],
+   "text": "拾屿（虚构）生物检测有限公司",
+   "box": [
+    400.6667,
+    840.64,
+    282.6667,
+    62.48
+   ],
+   "size": 24,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · A 区",
+    "生物医药"
+   ],
+   "text": "F08 · A 区生物医药",
+   "box": [
+    400.6667,
+    911.12,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#038"
+   ],
+   "text": "#038",
+   "box": [
+    613.3333,
+    792.8,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "澜溪检测"
+   ],
+   "text": "澜溪检测",
+   "box": [
+    733.3333,
+    850.72,
+    282.6667,
+    42.32
+   ],
+   "size": 32,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · A 区",
+    "生物医药"
+   ],
+   "text": "F08 · A 区生物医药",
+   "box": [
+    733.3333,
+    901.04,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#039"
+   ],
+   "text": "#039",
+   "box": [
+    946.0,
+    792.8,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "屿野"
+   ],
+   "text": "屿野",
+   "box": [
+    68.0,
+    1109.12,
+    282.6667,
+    42.32
+   ],
+   "size": 32,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · B 区",
+    "生物医药"
+   ],
+   "text": "F08 · B 区生物医药",
+   "box": [
+    68.0,
+    1159.44,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#040"
+   ],
+   "text": "#040",
+   "box": [
+    280.6667,
+    1051.2,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "榆岚文化视觉"
+   ],
+   "text": "榆岚文化视觉",
+   "box": [
+    400.6667,
+    1109.12,
+    282.6667,
+    42.32
+   ],
+   "size": 32,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F03 · C 区",
+    "设计创意"
+   ],
+   "text": "F03 · C 区设计创意",
+   "box": [
+    400.6667,
+    1159.44,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#041"
+   ],
+   "text": "#041",
+   "box": [
+    613.3333,
+    1051.2,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "望岚传媒"
+   ],
+   "text": "望岚传媒",
+   "box": [
+    733.3333,
+    1109.12,
+    282.6667,
+    42.32
+   ],
+   "size": 32,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F04 · A 区",
+    "设计创意"
+   ],
+   "text": "F04 · A 区设计创意",
+   "box": [
+    733.3333,
+    1159.44,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#042"
+   ],
+   "text": "#042",
+   "box": [
+    946.0,
+    1051.2,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "青荼（虚构）文化传媒",
+    "空间设计股份有限公司"
+   ],
+   "text": "青荼（虚构）文化传媒空间设计股份有限公司",
+   "box": [
+    68.0,
+    1357.44,
+    282.6667,
+    62.48
+   ],
+   "size": 24,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F04 · C 区",
+    "设计创意"
+   ],
+   "text": "F04 · C 区设计创意",
+   "box": [
+    68.0,
+    1427.92,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#043"
+   ],
+   "text": "#043",
+   "box": [
+    280.6667,
+    1309.6,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "榕野设计"
+   ],
+   "text": "榕野设计",
+   "box": [
+    400.6667,
+    1367.52,
+    282.6667,
+    42.32
+   ],
+   "size": 32,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F05 · A 区",
+    "设计创意"
+   ],
+   "text": "F05 · A 区设计创意",
+   "box": [
+    400.6667,
+    1417.84,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#044"
+   ],
+   "text": "#044",
+   "box": [
+    613.3333,
+    1309.6,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "澄屿（虚构）设计文化事务所"
+   ],
+   "text": "澄屿（虚构）设计文化事务所",
+   "box": [
+    733.3333,
+    1374.45,
+    282.6667,
+    28.46
+   ],
+   "size": 21,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#11151C",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F05 · A 区",
+    "设计创意"
+   ],
+   "text": "F05 · A 区设计创意",
+   "box": [
+    733.3333,
+    1410.91,
+    282.6667,
+    48.24
+   ],
+   "size": 18,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "#045"
+   ],
+   "text": "#045",
+   "box": [
+    946.0,
+    1309.6,
+    66,
+    24
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#CFC3AD",
+   "tag": "index"
+  },
+  {
+   "lines": [
+    "数字科技 25"
+   ],
+   "text": "数字科技 25",
+   "box": [
+    70,
+    1572,
+    290,
+    26
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "legend"
+  },
+  {
+   "lines": [
+    "生物医药 15"
+   ],
+   "text": "生物医药 15",
+   "box": [
+    390,
+    1572,
+    290,
+    26
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "legend"
+  },
+  {
+   "lines": [
+    "设计创意 12"
+   ],
+   "text": "设计创意 12",
+   "box": [
+    710,
+    1572,
+    290,
+    26
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "legend"
+  },
+  {
+   "lines": [
+    "现代物流 12"
+   ],
+   "text": "现代物流 12",
+   "box": [
+    70,
+    1616,
+    290,
+    26
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "legend"
+  },
+  {
+   "lines": [
+    "专业服务 16"
+   ],
+   "text": "专业服务 16",
+   "box": [
+    390,
+    1616,
+    290,
+    26
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "legend"
+  },
+  {
+   "lines": [
+    "绿色能源 20"
+   ],
+   "text": "绿色能源 20",
+   "box": [
+    710,
+    1616,
+    290,
+    26
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "legend"
+  },
+  {
+   "lines": [
+    "自动轮播 · 12 s/页 · 1080 × 1920 px"
+   ],
+   "text": "自动轮播 · 12 s/页 · 1080 × 1920 px",
+   "box": [
+    48,
+    1682,
+    540.0,
+    22
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "runmode"
+  },
+  {
+   "lines": [
+    "会员空间平台 · 电子名录"
+   ],
+   "text": "会员空间平台 · 电子名录",
+   "box": [
+    48,
+    1846,
+    560,
+    30
+   ],
+   "size": 20,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": "brand_foot"
+  },
+  {
+   "lines": [
+    "每页 15 家 · 自动轮播"
+   ],
+   "text": "每页 15 家 · 自动轮播",
+   "box": [
+    48,
+    1880,
+    400,
+    26
+   ],
+   "size": 16,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "MEMBER SPACE PLATFORM"
+   ],
+   "text": "MEMBER SPACE PLATFORM",
+   "box": [
+    680,
+    1854,
+    352,
+    26
+   ],
+   "size": 15,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": "brand_foot_roman"
+  }
+ ],
+ "meta": {
+  "mode": "portrait",
+  "page": 3,
+  "cell": [
+   318.667,
+   244.4
+  ]
+ }
+}

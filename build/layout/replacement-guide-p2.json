@@ -1,0 +1,246 @@
+{
+ "w": 210.0,
+ "h": 297.0,
+ "bleed": 3.0,
+ "texts": [
+  {
+   "lines": [
+    "会员空间平台"
+   ],
+   "text": "会员空间平台",
+   "box": [
+    12,
+    5,
+    150,
+    16
+   ],
+   "size": 9,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "替换示意 01–04"
+   ],
+   "text": "替换示意 01–04",
+   "box": [
+    110,
+    5,
+    88,
+    16
+   ],
+   "size": 8.2,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "换一块牌，四步、约 90 秒"
+   ],
+   "text": "换一块牌，四步、约 90 秒",
+   "box": [
+    12,
+    32,
+    192,
+    16
+   ],
+   "size": 12.4,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "步骤 1 · 拔出旧牌"
+   ],
+   "text": "步骤 1 · 拔出旧牌",
+   "box": [
+    14,
+    54,
+    84,
+    12
+   ],
+   "size": 7.4,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "上沿缺口下压，",
+    "向前抽出，不拆背板。"
+   ],
+   "text": "上沿缺口下压，向前抽出，不拆背板。",
+   "box": [
+    14,
+    116,
+    84,
+    18
+   ],
+   "size": 4.9,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "步骤 2 · 清洁插槽"
+   ],
+   "text": "步骤 2 · 清洁插槽",
+   "box": [
+    114,
+    54,
+    84,
+    12
+   ],
+   "size": 7.4,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "无水酒精 + 无尘布，",
+    "干透后插牌。"
+   ],
+   "text": "无水酒精 + 无尘布，干透后插牌。",
+   "box": [
+    114,
+    116,
+    84,
+    18
+   ],
+   "size": 4.9,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "步骤 3 · 插入新牌"
+   ],
+   "text": "步骤 3 · 插入新牌",
+   "box": [
+    14,
+    154,
+    84,
+    12
+   ],
+   "size": 7.4,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "左上定位点对齐，",
+    "推至卡扣到位。"
+   ],
+   "text": "左上定位点对齐，推至卡扣到位。",
+   "box": [
+    14,
+    216,
+    84,
+    18
+   ],
+   "size": 4.9,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "步骤 4 · 核对信息"
+   ],
+   "text": "步骤 4 · 核对信息",
+   "box": [
+    114,
+    154,
+    84,
+    12
+   ],
+   "size": 7.4,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "色带 = 行业，F 号 = 楼层，",
+    "编号 001–100 连续。"
+   ],
+   "text": "色带 = 行业，F 号 = 楼层，编号 001–100 连续。",
+   "box": [
+    114,
+    216,
+    84,
+    18
+   ],
+   "size": 4.9,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "提示：铭牌编号 001–100 与名录墙填充顺序一致；换牌后在中台名录重新导出即可。"
+   ],
+   "text": "提示：铭牌编号 001–100 与名录墙填充顺序一致；换牌后在中台名录重新导出即可。",
+   "box": [
+    12,
+    252,
+    190,
+    14
+   ],
+   "size": 4.9,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "会员空间平台 · 替换示意 · A4 · CMYK · 出血 3 mm"
+   ],
+   "text": "会员空间平台 · 替换示意 · A4 · CMYK · 出血 3 mm",
+   "box": [
+    5,
+    287,
+    200,
+    8
+   ],
+   "size": 5.6,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  }
+ ],
+ "meta": {}
+}

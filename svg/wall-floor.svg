@@ -1,0 +1,822 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2406mm" height="1206mm" viewBox="0 0 2406 1206">
+<g transform="translate(3 3)" font-family="Noto Sans SC, Source Han Sans SC, sans-serif">
+<rect x="-3" y="-3" width="2406" height="1206" fill="#FBFAF6"/>
+<rect x="0" y="0" width="2400" height="190" fill="#1F2A44"/>
+<text x="60" y="55.36" font-size="22" fill="#E8DCC8" font-weight="700" xml:space="preserve">会员空间平台</text>
+<text x="60" y="116.48" font-size="46" fill="#E8DCC8" font-weight="700" xml:space="preserve">会员企业名录</text>
+<text x="60" y="160.56" font-size="12" fill="#E8DCC8" xml:space="preserve">排序键：楼层 → 区域 → 名称</text>
+<text x="2140" y="91.2" font-size="40" fill="#E8DCC8" font-weight="700" xml:space="preserve">按楼层排列</text>
+<text x="1900.68" y="142.12" font-size="11.5" fill="#E8DCC8" xml:space="preserve">10 列 × 10 行在册 100 家 + 20 个扩展位（20%）· 单块 200 × 60 mm · 拼缝 10 mm</text>
+<text x="2134.49" y="169.48" font-size="8.5" fill="#E8DCC8" xml:space="preserve">1:1 实际尺寸 2400 × 1200 mm · CMYK · 出血 3 mm</text>
+<text x="60" y="203.04" font-size="8" fill="#6E7684" xml:space="preserve">示例物料：企业名称与楼层编号均为虚构，不对应任何真实企业、楼宇或地址。</text>
+<rect x="155" y="230" width="200" height="60" fill="#F3EDE1"/>
+<rect x="155" y="230" width="6" height="60" fill="#1F2A44"/>
+<text x="169" y="261.242" font-size="5.6444" fill="#1F2A44" font-weight="700" xml:space="preserve">屿光精密制造信息有限责任公司</text>
+<text x="301.217" y="250.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · A 区</text>
+<text x="318.2" y="268.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="342.009" y="238.752" font-size="5.4" fill="#6E7684" xml:space="preserve">001</text>
+<rect x="155" y="230" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="365" y="230" width="200" height="60" fill="#F3EDE1"/>
+<rect x="365" y="230" width="6" height="60" fill="#8C6239"/>
+<text x="379" y="261.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">楷町</text>
+<text x="511.217" y="250.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · A 区</text>
+<text x="528.2" y="268.336" font-size="7.2" fill="#6E7684" xml:space="preserve">现代物流</text>
+<text x="552.009" y="238.752" font-size="5.4" fill="#6E7684" xml:space="preserve">002</text>
+<rect x="365" y="230" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="575" y="230" width="200" height="60" fill="#F3EDE1"/>
+<rect x="575" y="230" width="6" height="60" fill="#2F6B62"/>
+<text x="589" y="257.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">榆溪（虚构）细胞治</text>
+<text x="589" y="264.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">疗生物股份有限公司</text>
+<text x="721.217" y="250.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · A 区</text>
+<text x="738.2" y="268.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="762.009" y="238.752" font-size="5.4" fill="#6E7684" xml:space="preserve">003</text>
+<rect x="575" y="230" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="785" y="230" width="200" height="60" fill="#F3EDE1"/>
+<rect x="785" y="230" width="6" height="60" fill="#8C6239"/>
+<text x="799" y="261.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">澜溪贸易仓储</text>
+<text x="931.217" y="250.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · A 区</text>
+<text x="948.2" y="268.336" font-size="7.2" fill="#6E7684" xml:space="preserve">现代物流</text>
+<text x="972.009" y="238.752" font-size="5.4" fill="#6E7684" xml:space="preserve">004</text>
+<rect x="785" y="230" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="995" y="230" width="200" height="60" fill="#F3EDE1"/>
+<rect x="995" y="230" width="6" height="60" fill="#2F6B62"/>
+<text x="1009" y="261.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">知屿健康（虚构）</text>
+<text x="1141.22" y="250.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · A 区</text>
+<text x="1158.2" y="268.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="1182.01" y="238.752" font-size="5.4" fill="#6E7684" xml:space="preserve">005</text>
+<rect x="995" y="230" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1205" y="230" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1205" y="230" width="6" height="60" fill="#6E7684"/>
+<text x="1219" y="261.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">陶丘审计人力资源服务部</text>
+<text x="1351.22" y="250.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · A 区</text>
+<text x="1368.2" y="268.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="1392.01" y="238.752" font-size="5.4" fill="#6E7684" xml:space="preserve">006</text>
+<rect x="1205" y="230" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1415" y="230" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1415" y="230" width="6" height="60" fill="#8C6239"/>
+<text x="1429" y="261.087" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">枫屿（虚构）仓储供应链有限责任公司</text>
+<text x="1560.86" y="250.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · B 区</text>
+<text x="1578.2" y="268.336" font-size="7.2" fill="#6E7684" xml:space="preserve">现代物流</text>
+<text x="1602.01" y="238.752" font-size="5.4" fill="#6E7684" xml:space="preserve">007</text>
+<rect x="1415" y="230" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1625" y="230" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1625" y="230" width="6" height="60" fill="#1F2A44"/>
+<text x="1639" y="261.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">澜序智能物联网</text>
+<text x="1770.86" y="250.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · B 区</text>
+<text x="1788.2" y="268.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="1812.01" y="238.752" font-size="5.4" fill="#6E7684" xml:space="preserve">008</text>
+<rect x="1625" y="230" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1835" y="230" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1835" y="230" width="6" height="60" fill="#1F2A44"/>
+<text x="1849" y="261.087" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">珙溪（虚构）精密制造股份有限公司</text>
+<text x="1980.86" y="250.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · B 区</text>
+<text x="1998.2" y="268.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="2022.01" y="238.752" font-size="5.4" fill="#6E7684" xml:space="preserve">009</text>
+<rect x="1835" y="230" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="2045" y="230" width="200" height="60" fill="#F3EDE1"/>
+<rect x="2045" y="230" width="6" height="60" fill="#6E7F4A"/>
+<text x="2059" y="257.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">知泮（虚构）绿色能源</text>
+<text x="2059" y="264.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">节能环保股份有限公司</text>
+<text x="2190.86" y="250.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · B 区</text>
+<text x="2208.2" y="268.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="2232.01" y="238.752" font-size="5.4" fill="#6E7684" xml:space="preserve">010</text>
+<rect x="2045" y="230" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="155" y="300" width="200" height="60" fill="#F3EDE1"/>
+<rect x="155" y="300" width="6" height="60" fill="#6E7F4A"/>
+<text x="169" y="331.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">研丘材料能源</text>
+<text x="300.857" y="320.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · B 区</text>
+<text x="318.2" y="338.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="342.009" y="308.752" font-size="5.4" fill="#6E7684" xml:space="preserve">011</text>
+<rect x="155" y="300" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="365" y="300" width="200" height="60" fill="#F3EDE1"/>
+<rect x="365" y="300" width="6" height="60" fill="#2F6B62"/>
+<text x="379" y="331.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">素岚医药工作室</text>
+<text x="510.857" y="320.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · B 区</text>
+<text x="528.2" y="338.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="552.009" y="308.752" font-size="5.4" fill="#6E7684" xml:space="preserve">012</text>
+<rect x="365" y="300" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="575" y="300" width="200" height="60" fill="#F3EDE1"/>
+<rect x="575" y="300" width="6" height="60" fill="#6E7F4A"/>
+<text x="589" y="331.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">弦町节能环保有限公司</text>
+<text x="721.082" y="320.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · C 区</text>
+<text x="738.2" y="338.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="762.009" y="308.752" font-size="5.4" fill="#6E7684" xml:space="preserve">013</text>
+<rect x="575" y="300" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="785" y="300" width="200" height="60" fill="#F3EDE1"/>
+<rect x="785" y="300" width="6" height="60" fill="#E4572E"/>
+<text x="799" y="331.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">榆岚文化视觉</text>
+<text x="931.082" y="320.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · C 区</text>
+<text x="948.2" y="338.336" font-size="7.2" fill="#6E7684" xml:space="preserve">设计创意</text>
+<text x="972.009" y="308.752" font-size="5.4" fill="#6E7684" xml:space="preserve">014</text>
+<rect x="785" y="300" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="995" y="300" width="200" height="60" fill="#F3EDE1"/>
+<rect x="995" y="300" width="6" height="60" fill="#6E7F4A"/>
+<text x="1009" y="331.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">汀序</text>
+<text x="1141.08" y="320.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · C 区</text>
+<text x="1158.2" y="338.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="1182.01" y="308.752" font-size="5.4" fill="#6E7684" xml:space="preserve">015</text>
+<rect x="995" y="300" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1205" y="300" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1205" y="300" width="6" height="60" fill="#8C6239"/>
+<text x="1219" y="327.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">汀序（虚构）商务智</text>
+<text x="1219" y="334.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">慧物流有限责任公司</text>
+<text x="1351.08" y="320.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · C 区</text>
+<text x="1368.2" y="338.336" font-size="7.2" fill="#6E7684" xml:space="preserve">现代物流</text>
+<text x="1392.01" y="308.752" font-size="5.4" fill="#6E7684" xml:space="preserve">016</text>
+<rect x="1205" y="300" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1415" y="300" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1415" y="300" width="6" height="60" fill="#6E7684"/>
+<text x="1429" y="331.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">知泮人力法务工作室</text>
+<text x="1561.08" y="320.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · C 区</text>
+<text x="1578.2" y="338.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="1602.01" y="308.752" font-size="5.4" fill="#6E7684" xml:space="preserve">017</text>
+<rect x="1415" y="300" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1625" y="300" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1625" y="300" width="6" height="60" fill="#2F6B62"/>
+<text x="1639" y="327.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">素岚（虚构）细胞治</text>
+<text x="1639" y="334.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">疗生物有限责任公司</text>
+<text x="1771.08" y="320.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F03 · C 区</text>
+<text x="1788.2" y="338.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="1812.01" y="308.752" font-size="5.4" fill="#6E7684" xml:space="preserve">018</text>
+<rect x="1625" y="300" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1835" y="300" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1835" y="300" width="6" height="60" fill="#E4572E"/>
+<text x="1849" y="331.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">望岚传媒</text>
+<text x="1981.22" y="320.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · A 区</text>
+<text x="1998.2" y="338.336" font-size="7.2" fill="#6E7684" xml:space="preserve">设计创意</text>
+<text x="2022.01" y="308.752" font-size="5.4" fill="#6E7684" xml:space="preserve">019</text>
+<rect x="1835" y="300" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="2045" y="300" width="200" height="60" fill="#F3EDE1"/>
+<rect x="2045" y="300" width="6" height="60" fill="#8C6239"/>
+<text x="2059" y="331.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">朴丘</text>
+<text x="2191.22" y="320.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · A 区</text>
+<text x="2208.2" y="338.336" font-size="7.2" fill="#6E7684" xml:space="preserve">现代物流</text>
+<text x="2232.01" y="308.752" font-size="5.4" fill="#6E7684" xml:space="preserve">020</text>
+<rect x="2045" y="300" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="155" y="370" width="200" height="60" fill="#F3EDE1"/>
+<rect x="155" y="370" width="6" height="60" fill="#1F2A44"/>
+<text x="169" y="401.242" font-size="5.6444" fill="#1F2A44" font-weight="700" xml:space="preserve">朴丘（虚构）科技云计算有限公司</text>
+<text x="301.217" y="390.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · A 区</text>
+<text x="318.2" y="408.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="342.009" y="378.752" font-size="5.4" fill="#6E7684" xml:space="preserve">021</text>
+<rect x="155" y="370" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="365" y="370" width="200" height="60" fill="#F3EDE1"/>
+<rect x="365" y="370" width="6" height="60" fill="#6E7684"/>
+<text x="379" y="401.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">淮序（虚构）教育</text>
+<text x="511.217" y="390.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · A 区</text>
+<text x="528.2" y="408.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="552.009" y="378.752" font-size="5.4" fill="#6E7684" xml:space="preserve">022</text>
+<rect x="365" y="370" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="575" y="370" width="200" height="60" fill="#F3EDE1"/>
+<rect x="575" y="370" width="6" height="60" fill="#1F2A44"/>
+<text x="589" y="401.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">研溪精密制造人工智能研究院</text>
+<text x="721.217" y="390.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · A 区</text>
+<text x="738.2" y="408.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="762.009" y="378.752" font-size="5.4" fill="#6E7684" xml:space="preserve">023</text>
+<rect x="575" y="370" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="785" y="370" width="200" height="60" fill="#F3EDE1"/>
+<rect x="785" y="370" width="6" height="60" fill="#8C6239"/>
+<text x="799" y="401.087" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">青荼（虚构）商务供应链股份有限公司</text>
+<text x="931.217" y="390.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · A 区</text>
+<text x="948.2" y="408.336" font-size="7.2" fill="#6E7684" xml:space="preserve">现代物流</text>
+<text x="972.009" y="378.752" font-size="5.4" fill="#6E7684" xml:space="preserve">024</text>
+<rect x="785" y="370" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="995" y="370" width="200" height="60" fill="#F3EDE1"/>
+<rect x="995" y="370" width="6" height="60" fill="#8C6239"/>
+<text x="1009" y="397.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">汀岚（虚构）智慧物</text>
+<text x="1009" y="404.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">流供应链有限责任公司</text>
+<text x="1140.86" y="390.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · B 区</text>
+<text x="1158.2" y="408.336" font-size="7.2" fill="#6E7684" xml:space="preserve">现代物流</text>
+<text x="1182.01" y="378.752" font-size="5.4" fill="#6E7684" xml:space="preserve">025</text>
+<rect x="995" y="370" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1205" y="370" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1205" y="370" width="6" height="60" fill="#2F6B62"/>
+<text x="1219" y="401.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">沐町里检测</text>
+<text x="1350.86" y="390.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · B 区</text>
+<text x="1368.2" y="408.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="1392.01" y="378.752" font-size="5.4" fill="#6E7684" xml:space="preserve">026</text>
+<rect x="1205" y="370" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1415" y="370" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1415" y="370" width="6" height="60" fill="#1F2A44"/>
+<text x="1429" y="401.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">澈原人工智能信息有限公司</text>
+<text x="1560.86" y="390.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · B 区</text>
+<text x="1578.2" y="408.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="1602.01" y="378.752" font-size="5.4" fill="#6E7684" xml:space="preserve">027</text>
+<rect x="1415" y="370" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1625" y="370" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1625" y="370" width="6" height="60" fill="#6E7684"/>
+<text x="1639" y="401.242" font-size="5.6444" fill="#1F2A44" font-weight="700" xml:space="preserve">澈原（虚构）人力资源教育研究院</text>
+<text x="1770.86" y="390.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · B 区</text>
+<text x="1788.2" y="408.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="1812.01" y="378.752" font-size="5.4" fill="#6E7684" xml:space="preserve">028</text>
+<rect x="1625" y="370" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1835" y="370" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1835" y="370" width="6" height="60" fill="#6E7F4A"/>
+<text x="1849" y="401.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">素岚储能绿色能源事务所</text>
+<text x="1980.86" y="390.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · B 区</text>
+<text x="1998.2" y="408.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="2022.01" y="378.752" font-size="5.4" fill="#6E7684" xml:space="preserve">029</text>
+<rect x="1835" y="370" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="2045" y="370" width="200" height="60" fill="#F3EDE1"/>
+<rect x="2045" y="370" width="6" height="60" fill="#2F6B62"/>
+<text x="2059" y="401.087" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">陶丘（虚构）细胞治疗生物医药工作室</text>
+<text x="2190.86" y="390.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · B 区</text>
+<text x="2208.2" y="408.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="2232.01" y="378.752" font-size="5.4" fill="#6E7684" xml:space="preserve">030</text>
+<rect x="2045" y="370" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="155" y="440" width="200" height="60" fill="#F3EDE1"/>
+<rect x="155" y="440" width="6" height="60" fill="#6E7684"/>
+<text x="169" y="471.242" font-size="5.6444" fill="#1F2A44" font-weight="700" xml:space="preserve">拾屿（虚构）财税人力资源事务所</text>
+<text x="301.082" y="460.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · C 区</text>
+<text x="318.2" y="478.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="342.009" y="448.752" font-size="5.4" fill="#6E7684" xml:space="preserve">031</text>
+<rect x="155" y="440" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="365" y="440" width="200" height="60" fill="#F3EDE1"/>
+<rect x="365" y="440" width="6" height="60" fill="#1F2A44"/>
+<text x="379" y="471.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">朴野智能科技有限公司</text>
+<text x="511.082" y="460.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · C 区</text>
+<text x="528.2" y="478.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="552.009" y="448.752" font-size="5.4" fill="#6E7684" xml:space="preserve">032</text>
+<rect x="365" y="440" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="575" y="440" width="200" height="60" fill="#F3EDE1"/>
+<rect x="575" y="440" width="6" height="60" fill="#1F2A44"/>
+<text x="589" y="471.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">沐溪物联网机器人工作室</text>
+<text x="721.082" y="460.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · C 区</text>
+<text x="738.2" y="478.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="762.009" y="448.752" font-size="5.4" fill="#6E7684" xml:space="preserve">033</text>
+<rect x="575" y="440" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="785" y="440" width="200" height="60" fill="#F3EDE1"/>
+<rect x="785" y="440" width="6" height="60" fill="#2F6B62"/>
+<text x="799" y="471.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">霁溪医药</text>
+<text x="931.082" y="460.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · C 区</text>
+<text x="948.2" y="478.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="972.009" y="448.752" font-size="5.4" fill="#6E7684" xml:space="preserve">034</text>
+<rect x="785" y="440" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="995" y="440" width="200" height="60" fill="#F3EDE1"/>
+<rect x="995" y="440" width="6" height="60" fill="#6E7684"/>
+<text x="1009" y="471.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">青荼审计教育服务部</text>
+<text x="1141.08" y="460.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · C 区</text>
+<text x="1158.2" y="478.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="1182.01" y="448.752" font-size="5.4" fill="#6E7684" xml:space="preserve">035</text>
+<rect x="995" y="440" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1205" y="440" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1205" y="440" width="6" height="60" fill="#E4572E"/>
+<text x="1219" y="467.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">青荼（虚构）文化传媒</text>
+<text x="1219" y="474.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">空间设计股份有限公司</text>
+<text x="1351.08" y="460.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F04 · C 区</text>
+<text x="1368.2" y="478.336" font-size="7.2" fill="#6E7684" xml:space="preserve">设计创意</text>
+<text x="1392.01" y="448.752" font-size="5.4" fill="#6E7684" xml:space="preserve">036</text>
+<rect x="1205" y="440" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1415" y="440" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1415" y="440" width="6" height="60" fill="#1F2A44"/>
+<text x="1429" y="471.242" font-size="5.6444" fill="#1F2A44" font-weight="700" xml:space="preserve">栖冶信息数字科技股份有限公司</text>
+<text x="1561.22" y="460.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · A 区</text>
+<text x="1578.2" y="478.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="1602.01" y="448.752" font-size="5.4" fill="#6E7684" xml:space="preserve">037</text>
+<rect x="1415" y="440" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1625" y="440" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1625" y="440" width="6" height="60" fill="#6E7684"/>
+<text x="1639" y="471.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">榆岸审计研究院</text>
+<text x="1771.22" y="460.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · A 区</text>
+<text x="1788.2" y="478.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="1812.01" y="448.752" font-size="5.4" fill="#6E7684" xml:space="preserve">038</text>
+<rect x="1625" y="440" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1835" y="440" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1835" y="440" width="6" height="60" fill="#E4572E"/>
+<text x="1849" y="471.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">榕野设计</text>
+<text x="1981.22" y="460.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · A 区</text>
+<text x="1998.2" y="478.336" font-size="7.2" fill="#6E7684" xml:space="preserve">设计创意</text>
+<text x="2022.01" y="448.752" font-size="5.4" fill="#6E7684" xml:space="preserve">039</text>
+<rect x="1835" y="440" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="2045" y="440" width="200" height="60" fill="#F3EDE1"/>
+<rect x="2045" y="440" width="6" height="60" fill="#E4572E"/>
+<text x="2059" y="471.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">澄屿（虚构）设计文化事务所</text>
+<text x="2191.22" y="460.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · A 区</text>
+<text x="2208.2" y="478.336" font-size="7.2" fill="#6E7684" xml:space="preserve">设计创意</text>
+<text x="2232.01" y="448.752" font-size="5.4" fill="#6E7684" xml:space="preserve">040</text>
+<rect x="2045" y="440" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="155" y="510" width="200" height="60" fill="#F3EDE1"/>
+<rect x="155" y="510" width="6" height="60" fill="#E4572E"/>
+<text x="169" y="541.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">澈川（虚构）传媒</text>
+<text x="301.217" y="530.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · A 区</text>
+<text x="318.2" y="548.336" font-size="7.2" fill="#6E7684" xml:space="preserve">设计创意</text>
+<text x="342.009" y="518.752" font-size="5.4" fill="#6E7684" xml:space="preserve">041</text>
+<rect x="155" y="510" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="365" y="510" width="200" height="60" fill="#F3EDE1"/>
+<rect x="365" y="510" width="6" height="60" fill="#1F2A44"/>
+<text x="379" y="541.242" font-size="5.6444" fill="#1F2A44" font-weight="700" xml:space="preserve">霁溪（虚构）物联网云计算工作室</text>
+<text x="511.217" y="530.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · A 区</text>
+<text x="528.2" y="548.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="552.009" y="518.752" font-size="5.4" fill="#6E7684" xml:space="preserve">042</text>
+<rect x="365" y="510" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="575" y="510" width="200" height="60" fill="#F3EDE1"/>
+<rect x="575" y="510" width="6" height="60" fill="#2F6B62"/>
+<text x="589" y="537.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">屿光（虚构）生物医药</text>
+<text x="589" y="544.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">细胞治疗股份有限公司</text>
+<text x="720.857" y="530.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · B 区</text>
+<text x="738.2" y="548.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="762.009" y="518.752" font-size="5.4" fill="#6E7684" xml:space="preserve">043</text>
+<rect x="575" y="510" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="785" y="510" width="200" height="60" fill="#F3EDE1"/>
+<rect x="785" y="510" width="6" height="60" fill="#8C6239"/>
+<text x="799" y="541.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">枫屿物流商务</text>
+<text x="930.857" y="530.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · B 区</text>
+<text x="948.2" y="548.336" font-size="7.2" fill="#6E7684" xml:space="preserve">现代物流</text>
+<text x="972.009" y="518.752" font-size="5.4" fill="#6E7684" xml:space="preserve">044</text>
+<rect x="785" y="510" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="995" y="510" width="200" height="60" fill="#F3EDE1"/>
+<rect x="995" y="510" width="6" height="60" fill="#6E7F4A"/>
+<text x="1009" y="537.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">枫屿（虚构）新材料</text>
+<text x="1009" y="544.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">绿色能源股份有限公司</text>
+<text x="1140.86" y="530.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · B 区</text>
+<text x="1158.2" y="548.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="1182.01" y="518.752" font-size="5.4" fill="#6E7684" xml:space="preserve">045</text>
+<rect x="995" y="510" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1205" y="510" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1205" y="510" width="6" height="60" fill="#E4572E"/>
+<text x="1219" y="541.242" font-size="5.6444" fill="#1F2A44" font-weight="700" xml:space="preserve">栖野视觉文化传媒股份有限公司</text>
+<text x="1350.86" y="530.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · B 区</text>
+<text x="1368.2" y="548.336" font-size="7.2" fill="#6E7684" xml:space="preserve">设计创意</text>
+<text x="1392.01" y="518.752" font-size="5.4" fill="#6E7684" xml:space="preserve">046</text>
+<rect x="1205" y="510" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1415" y="510" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1415" y="510" width="6" height="60" fill="#E4572E"/>
+<text x="1429" y="541.242" font-size="5.6444" fill="#1F2A44" font-weight="700" xml:space="preserve">桉序（虚构）文化设计有限公司</text>
+<text x="1560.86" y="530.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · B 区</text>
+<text x="1578.2" y="548.336" font-size="7.2" fill="#6E7684" xml:space="preserve">设计创意</text>
+<text x="1602.01" y="518.752" font-size="5.4" fill="#6E7684" xml:space="preserve">047</text>
+<rect x="1415" y="510" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1625" y="510" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1625" y="510" width="6" height="60" fill="#1F2A44"/>
+<text x="1639" y="541.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">研溪物联网数字科技有限公司</text>
+<text x="1770.86" y="530.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · B 区</text>
+<text x="1788.2" y="548.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="1812.01" y="518.752" font-size="5.4" fill="#6E7684" xml:space="preserve">048</text>
+<rect x="1625" y="510" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1835" y="510" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1835" y="510" width="6" height="60" fill="#6E7684"/>
+<text x="1849" y="541.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">屿野（虚构）人力服务部</text>
+<text x="1981.08" y="530.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · C 区</text>
+<text x="1998.2" y="548.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="2022.01" y="518.752" font-size="5.4" fill="#6E7684" xml:space="preserve">049</text>
+<rect x="1835" y="510" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="2045" y="510" width="200" height="60" fill="#F3EDE1"/>
+<rect x="2045" y="510" width="6" height="60" fill="#8C6239"/>
+<text x="2059" y="537.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">枫屿（虚构）供应链</text>
+<text x="2059" y="544.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">智慧物流股份有限公司</text>
+<text x="2191.08" y="530.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · C 区</text>
+<text x="2208.2" y="548.336" font-size="7.2" fill="#6E7684" xml:space="preserve">现代物流</text>
+<text x="2232.01" y="518.752" font-size="5.4" fill="#6E7684" xml:space="preserve">050</text>
+<rect x="2045" y="510" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="155" y="580" width="200" height="60" fill="#F3EDE1"/>
+<rect x="155" y="580" width="6" height="60" fill="#6E7F4A"/>
+<text x="169" y="611.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">澈町</text>
+<text x="301.082" y="600.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · C 区</text>
+<text x="318.2" y="618.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="342.009" y="588.752" font-size="5.4" fill="#6E7684" xml:space="preserve">051</text>
+<rect x="155" y="580" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="365" y="580" width="200" height="60" fill="#F3EDE1"/>
+<rect x="365" y="580" width="6" height="60" fill="#6E7684"/>
+<text x="379" y="611.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">霁川（虚构）教育人力工作室</text>
+<text x="511.082" y="600.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · C 区</text>
+<text x="528.2" y="618.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="552.009" y="588.752" font-size="5.4" fill="#6E7684" xml:space="preserve">052</text>
+<rect x="365" y="580" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="575" y="580" width="200" height="60" fill="#F3EDE1"/>
+<rect x="575" y="580" width="6" height="60" fill="#1F2A44"/>
+<text x="589" y="611.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">霁野数据精密制造</text>
+<text x="721.082" y="600.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F05 · C 区</text>
+<text x="738.2" y="618.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="762.009" y="588.752" font-size="5.4" fill="#6E7684" xml:space="preserve">053</text>
+<rect x="575" y="580" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="785" y="580" width="200" height="60" fill="#F3EDE1"/>
+<rect x="785" y="580" width="6" height="60" fill="#1F2A44"/>
+<text x="799" y="611.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">枫屿科技软件工作室</text>
+<text x="931.217" y="600.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · A 区</text>
+<text x="948.2" y="618.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="972.009" y="588.752" font-size="5.4" fill="#6E7684" xml:space="preserve">054</text>
+<rect x="785" y="580" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="995" y="580" width="200" height="60" fill="#F3EDE1"/>
+<rect x="995" y="580" width="6" height="60" fill="#6E7F4A"/>
+<text x="1009" y="607.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">榆溪（虚构）节能环</text>
+<text x="1009" y="614.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">保材料有限责任公司</text>
+<text x="1141.22" y="600.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · A 区</text>
+<text x="1158.2" y="618.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="1182.01" y="588.752" font-size="5.4" fill="#6E7684" xml:space="preserve">055</text>
+<rect x="995" y="580" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1205" y="580" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1205" y="580" width="6" height="60" fill="#6E7F4A"/>
+<text x="1219" y="611.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">沂町能源环保研究院</text>
+<text x="1351.22" y="600.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · A 区</text>
+<text x="1368.2" y="618.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="1392.01" y="588.752" font-size="5.4" fill="#6E7684" xml:space="preserve">056</text>
+<rect x="1205" y="580" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1415" y="580" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1415" y="580" width="6" height="60" fill="#1F2A44"/>
+<text x="1429" y="611.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">珙溪机器人</text>
+<text x="1561.22" y="600.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · A 区</text>
+<text x="1578.2" y="618.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="1602.01" y="588.752" font-size="5.4" fill="#6E7684" xml:space="preserve">057</text>
+<rect x="1415" y="580" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1625" y="580" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1625" y="580" width="6" height="60" fill="#1F2A44"/>
+<text x="1639" y="611.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">知泮信息商行</text>
+<text x="1771.22" y="600.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · A 区</text>
+<text x="1788.2" y="618.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="1812.01" y="588.752" font-size="5.4" fill="#6E7684" xml:space="preserve">058</text>
+<rect x="1625" y="580" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1835" y="580" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1835" y="580" width="6" height="60" fill="#1F2A44"/>
+<text x="1849" y="611.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">霁野机器人</text>
+<text x="1981.22" y="600.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · A 区</text>
+<text x="1998.2" y="618.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="2022.01" y="588.752" font-size="5.4" fill="#6E7684" xml:space="preserve">059</text>
+<rect x="1835" y="580" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="2045" y="580" width="200" height="60" fill="#F3EDE1"/>
+<rect x="2045" y="580" width="6" height="60" fill="#E4572E"/>
+<text x="2059" y="611.242" font-size="5.6444" fill="#1F2A44" font-weight="700" xml:space="preserve">栖野（虚构）视觉文化传媒研究院</text>
+<text x="2190.86" y="600.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · B 区</text>
+<text x="2208.2" y="618.336" font-size="7.2" fill="#6E7684" xml:space="preserve">设计创意</text>
+<text x="2232.01" y="588.752" font-size="5.4" fill="#6E7684" xml:space="preserve">060</text>
+<rect x="2045" y="580" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="155" y="650" width="200" height="60" fill="#F3EDE1"/>
+<rect x="155" y="650" width="6" height="60" fill="#2F6B62"/>
+<text x="169" y="681.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">汀序健康医药研究院</text>
+<text x="300.857" y="670.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · B 区</text>
+<text x="318.2" y="688.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="342.009" y="658.752" font-size="5.4" fill="#6E7684" xml:space="preserve">061</text>
+<rect x="155" y="650" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="365" y="650" width="200" height="60" fill="#F3EDE1"/>
+<rect x="365" y="650" width="6" height="60" fill="#1F2A44"/>
+<text x="379" y="681.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">澜町智能软件</text>
+<text x="510.857" y="670.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · B 区</text>
+<text x="528.2" y="688.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="552.009" y="658.752" font-size="5.4" fill="#6E7684" xml:space="preserve">062</text>
+<rect x="365" y="650" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="575" y="650" width="200" height="60" fill="#F3EDE1"/>
+<rect x="575" y="650" width="6" height="60" fill="#E4572E"/>
+<text x="589" y="677.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">澜町（虚构）文化传媒</text>
+<text x="589" y="684.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">空间设计有限责任公司</text>
+<text x="720.857" y="670.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · B 区</text>
+<text x="738.2" y="688.336" font-size="7.2" fill="#6E7684" xml:space="preserve">设计创意</text>
+<text x="762.009" y="658.752" font-size="5.4" fill="#6E7684" xml:space="preserve">063</text>
+<rect x="575" y="650" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="785" y="650" width="200" height="60" fill="#F3EDE1"/>
+<rect x="785" y="650" width="6" height="60" fill="#1F2A44"/>
+<text x="799" y="681.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">素町科技大数据事务所</text>
+<text x="930.857" y="670.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · B 区</text>
+<text x="948.2" y="688.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="972.009" y="658.752" font-size="5.4" fill="#6E7684" xml:space="preserve">064</text>
+<rect x="785" y="650" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="995" y="650" width="200" height="60" fill="#F3EDE1"/>
+<rect x="995" y="650" width="6" height="60" fill="#6E7684"/>
+<text x="1009" y="681.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">屿光财税有限责任公司</text>
+<text x="1141.08" y="670.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · C 区</text>
+<text x="1158.2" y="688.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="1182.01" y="658.752" font-size="5.4" fill="#6E7684" xml:space="preserve">065</text>
+<rect x="995" y="650" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1205" y="650" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1205" y="650" width="6" height="60" fill="#6E7F4A"/>
+<text x="1219" y="681.087" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">榆岸（虚构）新材料储能股份有限公司</text>
+<text x="1351.08" y="670.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · C 区</text>
+<text x="1368.2" y="688.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="1392.01" y="658.752" font-size="5.4" fill="#6E7684" xml:space="preserve">066</text>
+<rect x="1205" y="650" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1415" y="650" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1415" y="650" width="6" height="60" fill="#6E7684"/>
+<text x="1429" y="681.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">澈川财税教育服务部</text>
+<text x="1561.08" y="670.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · C 区</text>
+<text x="1578.2" y="688.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="1602.01" y="658.752" font-size="5.4" fill="#6E7684" xml:space="preserve">067</text>
+<rect x="1415" y="650" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1625" y="650" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1625" y="650" width="6" height="60" fill="#6E7F4A"/>
+<text x="1639" y="681.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">澜序节能环保新材料事务所</text>
+<text x="1771.08" y="670.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · C 区</text>
+<text x="1788.2" y="688.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="1812.01" y="658.752" font-size="5.4" fill="#6E7684" xml:space="preserve">068</text>
+<rect x="1625" y="650" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1835" y="650" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1835" y="650" width="6" height="60" fill="#E4572E"/>
+<text x="1849" y="681.087" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">珙溪（虚构）空间设计股份有限公司</text>
+<text x="1981.08" y="670.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F06 · C 区</text>
+<text x="1998.2" y="688.336" font-size="7.2" fill="#6E7684" xml:space="preserve">设计创意</text>
+<text x="2022.01" y="658.752" font-size="5.4" fill="#6E7684" xml:space="preserve">069</text>
+<rect x="1835" y="650" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="2045" y="650" width="200" height="60" fill="#F3EDE1"/>
+<rect x="2045" y="650" width="6" height="60" fill="#1F2A44"/>
+<text x="2059" y="681.087" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">屿野（虚构）科技云计算股份有限公司</text>
+<text x="2191.22" y="670.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · A 区</text>
+<text x="2208.2" y="688.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="2232.01" y="658.752" font-size="5.4" fill="#6E7684" xml:space="preserve">070</text>
+<rect x="2045" y="650" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="155" y="720" width="200" height="60" fill="#F3EDE1"/>
+<rect x="155" y="720" width="6" height="60" fill="#6E7F4A"/>
+<text x="169" y="751.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">弦野材料节能环保</text>
+<text x="301.217" y="740.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · A 区</text>
+<text x="318.2" y="758.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="342.009" y="728.752" font-size="5.4" fill="#6E7684" xml:space="preserve">071</text>
+<rect x="155" y="720" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="365" y="720" width="200" height="60" fill="#F3EDE1"/>
+<rect x="365" y="720" width="6" height="60" fill="#6E7684"/>
+<text x="379" y="751.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">栖野（虚构）教育咨询研究院</text>
+<text x="511.217" y="740.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · A 区</text>
+<text x="528.2" y="758.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="552.009" y="728.752" font-size="5.4" fill="#6E7684" xml:space="preserve">072</text>
+<rect x="365" y="720" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="575" y="720" width="200" height="60" fill="#F3EDE1"/>
+<rect x="575" y="720" width="6" height="60" fill="#8C6239"/>
+<text x="589" y="751.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">沂町供应链</text>
+<text x="721.217" y="740.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · A 区</text>
+<text x="738.2" y="758.336" font-size="7.2" fill="#6E7684" xml:space="preserve">现代物流</text>
+<text x="762.009" y="728.752" font-size="5.4" fill="#6E7684" xml:space="preserve">073</text>
+<rect x="575" y="720" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="785" y="720" width="200" height="60" fill="#F3EDE1"/>
+<rect x="785" y="720" width="6" height="60" fill="#6E7F4A"/>
+<text x="799" y="751.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">沐溪（虚构）新材料工作室</text>
+<text x="931.217" y="740.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · A 区</text>
+<text x="948.2" y="758.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="972.009" y="728.752" font-size="5.4" fill="#6E7684" xml:space="preserve">074</text>
+<rect x="785" y="720" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="995" y="720" width="200" height="60" fill="#F3EDE1"/>
+<rect x="995" y="720" width="6" height="60" fill="#1F2A44"/>
+<text x="1009" y="751.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">珙溪社</text>
+<text x="1141.22" y="740.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · A 区</text>
+<text x="1158.2" y="758.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="1182.01" y="728.752" font-size="5.4" fill="#6E7684" xml:space="preserve">075</text>
+<rect x="995" y="720" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1205" y="720" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1205" y="720" width="6" height="60" fill="#6E7F4A"/>
+<text x="1219" y="751.087" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">沂町（虚构）新材料环保有限责任公司</text>
+<text x="1350.86" y="740.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · B 区</text>
+<text x="1368.2" y="758.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="1392.01" y="728.752" font-size="5.4" fill="#6E7684" xml:space="preserve">076</text>
+<rect x="1205" y="720" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1415" y="720" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1415" y="720" width="6" height="60" fill="#E4572E"/>
+<text x="1429" y="751.087" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">沐溪（虚构）设计文化传媒有限公司</text>
+<text x="1560.86" y="740.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · B 区</text>
+<text x="1578.2" y="758.336" font-size="7.2" fill="#6E7684" xml:space="preserve">设计创意</text>
+<text x="1602.01" y="728.752" font-size="5.4" fill="#6E7684" xml:space="preserve">077</text>
+<rect x="1415" y="720" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1625" y="720" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1625" y="720" width="6" height="60" fill="#1F2A44"/>
+<text x="1639" y="751.087" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">澈川（虚构）大数据数字科技研究院</text>
+<text x="1770.86" y="740.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · B 区</text>
+<text x="1788.2" y="758.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="1812.01" y="728.752" font-size="5.4" fill="#6E7684" xml:space="preserve">078</text>
+<rect x="1625" y="720" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1835" y="720" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1835" y="720" width="6" height="60" fill="#2F6B62"/>
+<text x="1849" y="747.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">霁川（虚构）细胞治疗</text>
+<text x="1849" y="754.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">生物医药股份有限公司</text>
+<text x="1980.86" y="740.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · B 区</text>
+<text x="1998.2" y="758.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="2022.01" y="728.752" font-size="5.4" fill="#6E7684" xml:space="preserve">079</text>
+<rect x="1835" y="720" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="2045" y="720" width="200" height="60" fill="#F3EDE1"/>
+<rect x="2045" y="720" width="6" height="60" fill="#2F6B62"/>
+<text x="2059" y="751.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">霁溪社</text>
+<text x="2190.86" y="740.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · B 区</text>
+<text x="2208.2" y="758.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="2232.01" y="728.752" font-size="5.4" fill="#6E7684" xml:space="preserve">080</text>
+<rect x="2045" y="720" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="155" y="790" width="200" height="60" fill="#F3EDE1"/>
+<rect x="155" y="790" width="6" height="60" fill="#1F2A44"/>
+<text x="169" y="821.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">岱川云计算物联网有限公司</text>
+<text x="301.082" y="810.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · C 区</text>
+<text x="318.2" y="828.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="342.009" y="798.752" font-size="5.4" fill="#6E7684" xml:space="preserve">081</text>
+<rect x="155" y="790" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="365" y="790" width="200" height="60" fill="#F3EDE1"/>
+<rect x="365" y="790" width="6" height="60" fill="#1F2A44"/>
+<text x="379" y="821.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">弦野机器人科技</text>
+<text x="511.082" y="810.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · C 区</text>
+<text x="528.2" y="828.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="552.009" y="798.752" font-size="5.4" fill="#6E7684" xml:space="preserve">082</text>
+<rect x="365" y="790" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="575" y="790" width="200" height="60" fill="#F3EDE1"/>
+<rect x="575" y="790" width="6" height="60" fill="#8C6239"/>
+<text x="589" y="821.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">澈町仓储事务所</text>
+<text x="721.082" y="810.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · C 区</text>
+<text x="738.2" y="828.336" font-size="7.2" fill="#6E7684" xml:space="preserve">现代物流</text>
+<text x="762.009" y="798.752" font-size="5.4" fill="#6E7684" xml:space="preserve">083</text>
+<rect x="575" y="790" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="785" y="790" width="200" height="60" fill="#F3EDE1"/>
+<rect x="785" y="790" width="6" height="60" fill="#6E7F4A"/>
+<text x="799" y="817.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">素町（虚构）绿色能</text>
+<text x="799" y="824.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">源新材料有限责任公司</text>
+<text x="931.082" y="810.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · C 区</text>
+<text x="948.2" y="828.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="972.009" y="798.752" font-size="5.4" fill="#6E7684" xml:space="preserve">084</text>
+<rect x="785" y="790" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="995" y="790" width="200" height="60" fill="#F3EDE1"/>
+<rect x="995" y="790" width="6" height="60" fill="#1F2A44"/>
+<text x="1009" y="817.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">霁川（虚构）大数据</text>
+<text x="1009" y="824.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">数字科技有限责任公司</text>
+<text x="1141.08" y="810.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F07 · C 区</text>
+<text x="1158.2" y="828.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="1182.01" y="798.752" font-size="5.4" fill="#6E7684" xml:space="preserve">085</text>
+<rect x="995" y="790" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1205" y="790" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1205" y="790" width="6" height="60" fill="#8C6239"/>
+<text x="1219" y="821.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">岱川社</text>
+<text x="1351.22" y="810.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · A 区</text>
+<text x="1368.2" y="828.336" font-size="7.2" fill="#6E7684" xml:space="preserve">现代物流</text>
+<text x="1392.01" y="798.752" font-size="5.4" fill="#6E7684" xml:space="preserve">086</text>
+<rect x="1205" y="790" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1415" y="790" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1415" y="790" width="6" height="60" fill="#2F6B62"/>
+<text x="1429" y="821.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">弦野生物医药健康有限公司</text>
+<text x="1561.22" y="810.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · A 区</text>
+<text x="1578.2" y="828.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="1602.01" y="798.752" font-size="5.4" fill="#6E7684" xml:space="preserve">087</text>
+<rect x="1415" y="790" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1625" y="790" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1625" y="790" width="6" height="60" fill="#2F6B62"/>
+<text x="1639" y="821.242" font-size="5.6444" fill="#1F2A44" font-weight="700" xml:space="preserve">拾屿（虚构）生物检测有限公司</text>
+<text x="1771.22" y="810.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · A 区</text>
+<text x="1788.2" y="828.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="1812.01" y="798.752" font-size="5.4" fill="#6E7684" xml:space="preserve">088</text>
+<rect x="1625" y="790" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1835" y="790" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1835" y="790" width="6" height="60" fill="#2F6B62"/>
+<text x="1849" y="821.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">澜溪检测</text>
+<text x="1981.22" y="810.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · A 区</text>
+<text x="1998.2" y="828.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="2022.01" y="798.752" font-size="5.4" fill="#6E7684" xml:space="preserve">089</text>
+<rect x="1835" y="790" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="2045" y="790" width="200" height="60" fill="#F3EDE1"/>
+<rect x="2045" y="790" width="6" height="60" fill="#6E7F4A"/>
+<text x="2059" y="821.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">霁野新材料新能源事务所</text>
+<text x="2191.22" y="810.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · A 区</text>
+<text x="2208.2" y="828.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="2232.01" y="798.752" font-size="5.4" fill="#6E7684" xml:space="preserve">090</text>
+<rect x="2045" y="790" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="155" y="860" width="200" height="60" fill="#F3EDE1"/>
+<rect x="155" y="860" width="6" height="60" fill="#2F6B62"/>
+<text x="169" y="891.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">屿野</text>
+<text x="300.857" y="880.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · B 区</text>
+<text x="318.2" y="898.336" font-size="7.2" fill="#6E7684" xml:space="preserve">生物医药</text>
+<text x="342.009" y="868.752" font-size="5.4" fill="#6E7684" xml:space="preserve">091</text>
+<rect x="155" y="860" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="365" y="860" width="200" height="60" fill="#F3EDE1"/>
+<rect x="365" y="860" width="6" height="60" fill="#6E7684"/>
+<text x="379" y="891.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">屿野社</text>
+<text x="510.857" y="880.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · B 区</text>
+<text x="528.2" y="898.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="552.009" y="868.752" font-size="5.4" fill="#6E7684" xml:space="preserve">092</text>
+<rect x="365" y="860" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="575" y="860" width="200" height="60" fill="#F3EDE1"/>
+<rect x="575" y="860" width="6" height="60" fill="#6E7F4A"/>
+<text x="589" y="891.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">澈川新材料</text>
+<text x="720.857" y="880.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · B 区</text>
+<text x="738.2" y="898.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="762.009" y="868.752" font-size="5.4" fill="#6E7684" xml:space="preserve">093</text>
+<rect x="575" y="860" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="785" y="860" width="200" height="60" fill="#F3EDE1"/>
+<rect x="785" y="860" width="6" height="60" fill="#6E7684"/>
+<text x="799" y="891.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">澈町审计</text>
+<text x="930.857" y="880.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · B 区</text>
+<text x="948.2" y="898.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="972.009" y="868.752" font-size="5.4" fill="#6E7684" xml:space="preserve">094</text>
+<rect x="785" y="860" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="995" y="860" width="200" height="60" fill="#F3EDE1"/>
+<rect x="995" y="860" width="6" height="60" fill="#6E7684"/>
+<text x="1009" y="891.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">砾川社</text>
+<text x="1140.86" y="880.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · B 区</text>
+<text x="1158.2" y="898.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="1182.01" y="868.752" font-size="5.4" fill="#6E7684" xml:space="preserve">095</text>
+<rect x="995" y="860" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1205" y="860" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1205" y="860" width="6" height="60" fill="#6E7F4A"/>
+<text x="1219" y="887.827" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">桉序（虚构）新能源</text>
+<text x="1219" y="894.346" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">新材料有限责任公司</text>
+<text x="1351.08" y="880.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · C 区</text>
+<text x="1368.2" y="898.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="1392.01" y="868.752" font-size="5.4" fill="#6E7684" xml:space="preserve">096</text>
+<rect x="1205" y="860" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1415" y="860" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1415" y="860" width="6" height="60" fill="#1F2A44"/>
+<text x="1429" y="891.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">汀序大数据商行</text>
+<text x="1561.08" y="880.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · C 区</text>
+<text x="1578.2" y="898.336" font-size="7.2" fill="#6E7684" xml:space="preserve">数字科技</text>
+<text x="1602.01" y="868.752" font-size="5.4" fill="#6E7684" xml:space="preserve">097</text>
+<rect x="1415" y="860" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1625" y="860" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1625" y="860" width="6" height="60" fill="#6E7F4A"/>
+<text x="1639" y="891.397" font-size="6.35" fill="#1F2A44" font-weight="700" xml:space="preserve">沐溪能源材料（虚构）</text>
+<text x="1771.08" y="880.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · C 区</text>
+<text x="1788.2" y="898.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="1812.01" y="868.752" font-size="5.4" fill="#6E7684" xml:space="preserve">098</text>
+<rect x="1625" y="860" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="1835" y="860" width="200" height="60" fill="#F3EDE1"/>
+<rect x="1835" y="860" width="6" height="60" fill="#6E7684"/>
+<text x="1849" y="891.087" font-size="4.9389" fill="#1F2A44" font-weight="700" xml:space="preserve">沐町（虚构）财税咨询股份有限公司</text>
+<text x="1981.08" y="880.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · C 区</text>
+<text x="1998.2" y="898.336" font-size="7.2" fill="#6E7684" xml:space="preserve">专业服务</text>
+<text x="2022.01" y="868.752" font-size="5.4" fill="#6E7684" xml:space="preserve">099</text>
+<rect x="1835" y="860" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="2045" y="860" width="200" height="60" fill="#F3EDE1"/>
+<rect x="2045" y="860" width="6" height="60" fill="#6E7F4A"/>
+<text x="2059" y="891.242" font-size="5.6444" fill="#1F2A44" font-weight="700" xml:space="preserve">素岚绿色能源新材料有限责任公司</text>
+<text x="2191.08" y="880.92" font-size="9" fill="#1F2A44" font-weight="700" xml:space="preserve">F08 · C 区</text>
+<text x="2208.2" y="898.336" font-size="7.2" fill="#6E7684" xml:space="preserve">绿色能源</text>
+<text x="2232.01" y="868.752" font-size="5.4" fill="#6E7684" xml:space="preserve">100</text>
+<rect x="2045" y="860" width="200" height="60" fill="none" stroke="#CFC3AD" stroke-width="0.25"/>
+<rect x="155" y="930" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="240" y="952.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="236.471" y="972.336" font-size="7.2" fill="#6E7684" xml:space="preserve">E01 · 预留</text>
+<rect x="365" y="930" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="450" y="952.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="446.471" y="972.336" font-size="7.2" fill="#6E7684" xml:space="preserve">E02 · 预留</text>
+<rect x="575" y="930" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="660" y="952.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="656.471" y="972.336" font-size="7.2" fill="#6E7684" xml:space="preserve">E03 · 预留</text>
+<rect x="785" y="930" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="870" y="952.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="866.471" y="972.336" font-size="7.2" fill="#6E7684" xml:space="preserve">E04 · 预留</text>
+<rect x="995" y="930" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="1080" y="952.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="1076.47" y="972.336" font-size="7.2" fill="#6E7684" xml:space="preserve">E05 · 预留</text>
+<rect x="1205" y="930" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="1290" y="952.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="1286.47" y="972.336" font-size="7.2" fill="#6E7684" xml:space="preserve">E06 · 预留</text>
+<rect x="1415" y="930" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="1500" y="952.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="1496.47" y="972.336" font-size="7.2" fill="#6E7684" xml:space="preserve">E07 · 预留</text>
+<rect x="1625" y="930" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="1710" y="952.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="1706.47" y="972.336" font-size="7.2" fill="#6E7684" xml:space="preserve">E08 · 预留</text>
+<rect x="1835" y="930" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="1920" y="952.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="1916.47" y="972.336" font-size="7.2" fill="#6E7684" xml:space="preserve">E09 · 预留</text>
+<rect x="2045" y="930" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="2130" y="952.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="2126.47" y="972.336" font-size="7.2" fill="#6E7684" xml:space="preserve">E10 · 预留</text>
+<rect x="155" y="1000" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="240" y="1022.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="236.471" y="1042.34" font-size="7.2" fill="#6E7684" xml:space="preserve">E11 · 预留</text>
+<rect x="365" y="1000" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="450" y="1022.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="446.471" y="1042.34" font-size="7.2" fill="#6E7684" xml:space="preserve">E12 · 预留</text>
+<rect x="575" y="1000" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="660" y="1022.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="656.471" y="1042.34" font-size="7.2" fill="#6E7684" xml:space="preserve">E13 · 预留</text>
+<rect x="785" y="1000" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="870" y="1022.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="866.471" y="1042.34" font-size="7.2" fill="#6E7684" xml:space="preserve">E14 · 预留</text>
+<rect x="995" y="1000" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="1080" y="1022.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="1076.47" y="1042.34" font-size="7.2" fill="#6E7684" xml:space="preserve">E15 · 预留</text>
+<rect x="1205" y="1000" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="1290" y="1022.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="1286.47" y="1042.34" font-size="7.2" fill="#6E7684" xml:space="preserve">E16 · 预留</text>
+<rect x="1415" y="1000" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="1500" y="1022.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="1496.47" y="1042.34" font-size="7.2" fill="#6E7684" xml:space="preserve">E17 · 预留</text>
+<rect x="1625" y="1000" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="1710" y="1022.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="1706.47" y="1042.34" font-size="7.2" fill="#6E7684" xml:space="preserve">E18 · 预留</text>
+<rect x="1835" y="1000" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="1920" y="1022.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="1916.47" y="1042.34" font-size="7.2" fill="#6E7684" xml:space="preserve">E19 · 预留</text>
+<rect x="2045" y="1000" width="200" height="60" fill="none" stroke="#6E7684" stroke-width="0.4" stroke-dasharray="3 2"/>
+<text x="2130" y="1022.8" font-size="10" fill="#6E7684" xml:space="preserve">扩展位</text>
+<text x="2126.47" y="1042.34" font-size="7.2" fill="#6E7684" xml:space="preserve">E20 · 预留</text>
+<rect x="155" y="1074" width="376.2" height="44" fill="#1F2A44"/>
+<text x="161" y="1093.39" font-size="8.4" fill="#E8DCC8" xml:space="preserve">3F 18 家</text>
+<rect x="531.2" y="1074" width="376.2" height="44" fill="#1F2A44"/>
+<line x1="531.2" y1="1074" x2="531.2" y2="1118" stroke="#FBFAF6" stroke-width="1.2"/>
+<text x="537.2" y="1093.39" font-size="8.4" fill="#E8DCC8" xml:space="preserve">4F 18 家</text>
+<rect x="907.4" y="1074" width="355.3" height="44" fill="#1F2A44"/>
+<line x1="907.4" y1="1074" x2="907.4" y2="1118" stroke="#FBFAF6" stroke-width="1.2"/>
+<text x="913.4" y="1093.39" font-size="8.4" fill="#E8DCC8" xml:space="preserve">5F 17 家</text>
+<rect x="1262.7" y="1074" width="334.4" height="44" fill="#1F2A44"/>
+<line x1="1262.7" y1="1074" x2="1262.7" y2="1118" stroke="#FBFAF6" stroke-width="1.2"/>
+<text x="1268.7" y="1093.39" font-size="8.4" fill="#E8DCC8" xml:space="preserve">6F 16 家</text>
+<rect x="1597.1" y="1074" width="334.4" height="44" fill="#1F2A44"/>
+<line x1="1597.1" y1="1074" x2="1597.1" y2="1118" stroke="#FBFAF6" stroke-width="1.2"/>
+<text x="1603.1" y="1093.39" font-size="8.4" fill="#E8DCC8" xml:space="preserve">7F 16 家</text>
+<rect x="1931.5" y="1074" width="313.5" height="44" fill="#1F2A44"/>
+<line x1="1931.5" y1="1074" x2="1931.5" y2="1118" stroke="#FBFAF6" stroke-width="1.2"/>
+<text x="1937.5" y="1093.39" font-size="8.4" fill="#E8DCC8" xml:space="preserve">8F 15 家</text>
+<text x="155" y="1061.48" font-size="8.5" fill="#6E7684" xml:space="preserve">分组顺序（按填充顺序，自左向右、自上而下）</text>
+<rect x="155" y="1134" width="2090" height="0.4" fill="#CFC3AD"/>
+<text x="155" y="1151.48" font-size="8.5" fill="#6E7684" xml:space="preserve">行业标识</text>
+<rect x="245" y="1144" width="7" height="7" fill="#1F2A44"/>
+<text x="255" y="1149.72" font-size="9" fill="#1F2A44" xml:space="preserve">数字科技 25</text>
+<rect x="315" y="1144" width="7" height="7" fill="#2F6B62"/>
+<text x="325" y="1149.72" font-size="9" fill="#1F2A44" xml:space="preserve">生物医药 15</text>
+<rect x="385" y="1144" width="7" height="7" fill="#E4572E"/>
+<text x="395" y="1149.72" font-size="9" fill="#1F2A44" xml:space="preserve">设计创意 12</text>
+<rect x="455" y="1144" width="7" height="7" fill="#8C6239"/>
+<text x="465" y="1149.72" font-size="9" fill="#1F2A44" xml:space="preserve">现代物流 12</text>
+<rect x="525" y="1144" width="7" height="7" fill="#6E7684"/>
+<text x="535" y="1149.72" font-size="9" fill="#1F2A44" xml:space="preserve">专业服务 16</text>
+<rect x="595" y="1144" width="7" height="7" fill="#6E7F4A"/>
+<text x="605" y="1149.72" font-size="9" fill="#1F2A44" xml:space="preserve">绿色能源 20</text>
+<text x="155" y="1181.48" font-size="8.5" fill="#1F2A44" xml:space="preserve">单块铭牌可单独拔出更换，背板与拼缝不动；换牌只需替换 200 × 60 mm 铭牌。</text>
+<text x="1989.13" y="1151.48" font-size="8.5" fill="#1F2A44" xml:space="preserve">扩展位：预留 20 块（在册 100 家的 20%），沿用同一插槽规格。</text>
+<text x="2009.99" y="1181.48" font-size="8.5" fill="#6E7684" xml:space="preserve">铭牌编号 001–100 按填充顺序编排；扩展位编号 E01–E20。</text>
+</g></svg>

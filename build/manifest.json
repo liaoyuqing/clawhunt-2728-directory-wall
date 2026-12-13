@@ -1,0 +1,143 @@
+{
+ "print": [
+  {
+   "file": "print/board-standing-f03.pdf",
+   "w": 600.0,
+   "h": 1800.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/board-wall-f03.pdf",
+   "w": 800.0,
+   "h": 1200.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/board-standing-f04.pdf",
+   "w": 600.0,
+   "h": 1800.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/board-wall-f04.pdf",
+   "w": 800.0,
+   "h": 1200.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/board-standing-f05.pdf",
+   "w": 600.0,
+   "h": 1800.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/board-wall-f05.pdf",
+   "w": 800.0,
+   "h": 1200.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/board-standing-f06.pdf",
+   "w": 600.0,
+   "h": 1800.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/board-wall-f06.pdf",
+   "w": 800.0,
+   "h": 1200.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/board-standing-f07.pdf",
+   "w": 600.0,
+   "h": 1800.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/board-wall-f07.pdf",
+   "w": 800.0,
+   "h": 1200.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/board-standing-f08.pdf",
+   "w": 600.0,
+   "h": 1800.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/board-wall-f08.pdf",
+   "w": 800.0,
+   "h": 1200.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/wall-floor.pdf",
+   "w": 2400.0,
+   "h": 1200.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/wall-industry.pdf",
+   "w": 2400.0,
+   "h": 1200.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/wall-alpha.pdf",
+   "w": 2400.0,
+   "h": 1200.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/plate-200x60.pdf",
+   "w": 200.0,
+   "h": 60.0,
+   "pages": 1,
+   "bleed": 3.0
+  },
+  {
+   "file": "print/replacement-guide.pdf",
+   "w": 210.0,
+   "h": 297.0,
+   "pages": 2,
+   "bleed": 3.0
+  }
+ ],
+ "svg": [
+  "svg/board-standing-f03.svg",
+  "svg/board-wall-f03.svg",
+  "svg/board-standing-f04.svg",
+  "svg/board-wall-f04.svg",
+  "svg/board-standing-f05.svg",
+  "svg/board-wall-f05.svg",
+  "svg/board-standing-f06.svg",
+  "svg/board-wall-f06.svg",
+  "svg/board-standing-f07.svg",
+  "svg/board-wall-f07.svg",
+  "svg/board-standing-f08.svg",
+  "svg/board-wall-f08.svg",
+  "svg/wall-floor.svg",
+  "svg/wall-industry.svg",
+  "svg/wall-alpha.svg",
+  "svg/plate-200x60.svg",
+  "svg/replacement-guide.svg"
+ ],
+ "layout": []
+}

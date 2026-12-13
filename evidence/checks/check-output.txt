@@ -1,0 +1,48 @@
+PASS  AC1.1 wall grid is 10 columns x 10 active rows (+2 expansion rows) cols=10 rows=12 active=10
+PASS  AC1.2 expansion reserve is exactly 20% of the 100 plates         slots=20 = 20% of 100
+PASS  AC1.3 single plate trims at 200 x 60 mm (MediaBox = design + 2 x 3 mm bleed) MediaBox=206.0 x 66.0 mm TrimBox=200.0 x 60.0 mm
+PASS  AC1.4 floor scheme sheet holds 100 name plates and 20 expansion slots names=100 expansion=20
+PASS  AC1.5 plates on one 210 x 70 mm pitch: 10 filled rows + 2 reserved rows cols=10 filled_rows=10 reserved_rows=2 pitch=[210.0]/[70.0] seam=10/10 mm
+PASS  AC1.6 100 distinct company ids, numbered 001-100 exactly once    unique=100 index_range=1-100
+PASS  AC1.7 wall sheet is 1:1 at 2400 x 1200 mm with 3 mm bleed on all sides MediaBox=2406x1206 TrimBox=2400x1200 offset=3.0 mm
+PASS  AC1.8 replacement guide: A4, 2 pages, four numbered swap steps   pages=2 steps=4 page=210x297 mm
+PASS  AC1.9 guide page 1 carries the 1:1 plate elevation with real dimensions found 1:1 / 200 x 60 / cross-section / rail keywords
+PASS  AC1.10 all three scheme sheets trim at exactly 2400 x 1200 mm     max deviation=0.000 mm
+PASS  AC1.11 the six industry identity colours are used on the sheet    palette=6/6 ['#1F2A44', '#2F6B62', '#6E7684']
+PASS  AC1.12 print sheet is authored in DeviceCMYK (no RGB fill/stroke operators) cmyk_ops=804 rgb_ops=0
+PASS  AC2.1 three complete scheme sheets, each titled with its rule    floor=yes industry=yes alpha=yes 
+PASS  AC2.2 every sheet is a full 2400 x 1200 mm sheet with 3 mm bleed page boxes=[(2406.0, 1206.0)] mm
+PASS  AC2.3 each scheme orders all 100 companies exactly once          floor=100 industry=100 alpha=100 
+PASS  AC2.4 floor scheme runs 3F..8F in ascending order                floors=[3, 4, 5, 6, 7, 8]
+PASS  AC2.5 industry scheme groups by the six industry blocks, in brand order blocks=['数字科技', '生物医药', '设计创意', '现代物流', '专业服务', '绿色能源']
+PASS  AC2.6 alpha scheme runs A..Z by pinyin initial                   initials=ACDFGHJKLMPQRSTWXYZ
+PASS  AC2.7 the three schemes are materially different orders          distinct orders=3/3
+PASS  AC3.1 100 companies with 100 unique names and ids                rows=100 unique_names=100
+PASS  AC3.2 every name is 2-20 characters and each length is represented lengths=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] counts=[5, 5, 5, 5, 6, 6, 5, 6, 5, 5, 5, 5, 5, 6, 5, 6, 5, 5, 5]
+PASS  AC3.3 shipped subset font covers every character actually used   missing glyphs=0 
+PASS  AC3.4 plate names use only the authored ramp (18/16/14 pt, else 14/12/11 pt) checked=100 violations=0
+PASS  AC3.5 all three name modes are exercised by the 100 names        base=63 shrink=22 wrap=15
+PASS  AC3.6 no string in any layout is wider than its container box    texts=2980 overflow=0 worst=0.000 mm at 
+PASS  AC3.7 in the 2400 x 1200 PDF every grid span stays inside its own plate grid_spans=415 escapes=0 []
+PASS  AC3.8 all 100 names are present as real text in the printed sheet absent=0 []
+PASS  AC3.9 long names are set on two balanced lines inside the plate  two_line_names=15 two_line_texts_on_sheet=15
+PASS  AC3.10 floor boards are 600 x 1800 (standing) and 800 x 1200 (wall) trims files=12 trims=[(600.0, 1800.0), (800.0, 1200.0)]
+PASS  AC4.1 both screen orientations ship a paged playlist             modes=['landscape', 'portrait'] duration=12s
+PASS  AC4.2 no page carries more than 20 companies (hard cap honoured) per_page={'landscape': 20, 'portrait': 15} largest_page=20
+PASS  AC4.3 paging splits all 100 companies with no duplicate and no gap landscape pages=5 unique=100 total=100 portrait pages=7 unique=100 total=100 
+PASS  AC4.4 every rendered page is exactly 1920x1080 or 1080x1920 px   pngs=12 mismatches=0
+PASS  AC4.5 each screen PDF page box equals its pixel grid (1 unit = 1 px) checked=12 mismatches=0
+PASS  AC4.6 every page also ships an editable SVG next to PDF and PNG  svg files=12
+PASS  AC4.7 carousel player reads the playlist and auto-advances every 12 s duration=12000ms keys=['fetch', 'setInterval', 'portrait']
+PASS  AC4.8 each digital page draws exactly as many name cards as it lists pages_ok=12/12
+PASS  AC4.9 every page prints its own page x / N and one progress dot per page pager_ok=12 dots_ok=12 of 12 pages
+PASS  AC5.5a leak scan covered every shipped text asset                 text_files_scanned=69
+PASS  AC5.1 no name contains a digit, e-mail or URL fragment           names=100 violations=0
+PASS  AC5.2 no real brand, group or company name appears in the dataset blocklist=28 hits=[]
+PASS  AC5.3 no street, building, district or contact token in any name address tokens=16 hits=[]
+PASS  AC5.4 every name is composed only from the documented fictional morphemes pools=60 stems / 45 words / 10 suffixes, undecomposed=0 []
+PASS  AC5.5 no phone number, e-mail, IP or real address leaks into shipped assets files_with_hits=0 []
+PASS  AC5.6 names use only CJK characters and full-width parentheses   names=100 odd=0 []
+PASS  AC5.7 every wall sheet and floor board carries the fictional-content line sheets=15 missing=[]
+
+46/46 assertions passed

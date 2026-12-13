@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>MEMBER SPACE · digital directory carousel</title>
+<style>
+  html,body{margin:0;height:100%;background:#0d1017;color:#e8dcc8;
+    font-family:"Noto Sans SC",system-ui,sans-serif;overflow:hidden}
+  #stage{position:absolute;inset:0 0 56px;display:flex;align-items:center;justify-content:center}
+  img{max-width:100%;max-height:100%;box-shadow:0 12px 48px #0008}
+  #bar{position:absolute;left:0;right:0;bottom:0;height:56px;padding:0 16px;display:flex;gap:14px;
+    align-items:center;font-size:13px;background:#151a24;border-top:1px solid #2a3244}
+  button{background:#1f2a44;color:#e8dcc8;border:1px solid #3b4664;border-radius:6px;
+    padding:6px 12px;cursor:pointer;font-family:inherit}
+  #meta{margin-left:auto;opacity:.85}
+</style></head><body>
+<div id="stage"><img id="shot" alt="current page"></div>
+<div id="bar"><button id="prev">prev</button><button id="next">next</button>
+  <button id="toggle">pause</button><button id="switch">landscape / portrait</button>
+  <span id="mode"></span><span id="meta"></span></div>
+<script>
+const q = new URLSearchParams(location.search);
+let mode = q.get("mode") === "portrait" ? "portrait" : "landscape";
+let data = null, idx = 0, timer = null, playing = true;
+const shot = document.getElementById("shot"), meta = document.getElementById("meta");
+const modeEl = document.getElementById("mode");
+function draw() {
+  const p = data.modes[mode];
+  shot.src = p.pages[idx].png;
+  meta.textContent = p.w + "x" + p.h + " - page " + (idx + 1) + "/" + p.pages.length +
+    " - " + p.pages[idx].companies + " companies";
+  modeEl.textContent = mode;
+}
+function step(d) { const p = data.modes[mode]; idx = (idx + d + p.pages.length) % p.pages.length; draw(); }
+function play() { clearInterval(timer); if (playing) timer = setInterval(() => step(1), 12000); }
+document.getElementById("next").onclick = () => step(1);
+document.getElementById("prev").onclick = () => step(-1);
+document.getElementById("toggle").onclick = (e) => {
+  playing = !playing; e.target.textContent = playing ? "pause" : "play"; play();
+};
+document.getElementById("switch").onclick = () => {
+  mode = mode === "portrait" ? "landscape" : "portrait"; idx = 0; draw();
+};
+document.addEventListener("keydown", (e) => {
+  if (e.key === "ArrowRight") step(1);
+  if (e.key === "ArrowLeft") step(-1);
+  if (e.key.toLowerCase() === "m") { mode = mode === "portrait" ? "landscape" : "portrait";
+    idx = 0; draw(); }
+});
+fetch("playlist.json").then(r => r.json()).then(d => { data = d; draw(); play(); });
+</script></body></html>

@@ -1,0 +1,980 @@
+{
+ "w": 800.0,
+ "h": 1200.0,
+ "bleed": 3.0,
+ "texts": [
+  {
+   "lines": [
+    "会员空间平台"
+   ],
+   "text": "会员空间平台",
+   "box": [
+    45,
+    44,
+    380,
+    40
+   ],
+   "size": 22,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "FLOOR 08 · 楼层索引"
+   ],
+   "text": "FLOOR 08 · 楼层索引",
+   "box": [
+    45,
+    98,
+    380,
+    30
+   ],
+   "size": 12,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "08"
+   ],
+   "text": "08",
+   "box": [
+    560,
+    20,
+    200,
+    130
+   ],
+   "size": 96,
+   "bold": true,
+   "align": "right",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "本层会员 15 家 · 上限 20 家"
+   ],
+   "text": "本层会员 15 家 · 上限 20 家",
+   "box": [
+    45,
+    190,
+    500,
+    24
+   ],
+   "size": 10.5,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "A"
+   ],
+   "text": "A",
+   "box": [
+    45,
+    227,
+    24,
+    21
+   ],
+   "size": 11,
+   "bold": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "管理办公区"
+   ],
+   "text": "管理办公区",
+   "box": [
+    78,
+    226,
+    240,
+    20
+   ],
+   "size": 12,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "运营 · 财务 · 人事"
+   ],
+   "text": "运营 · 财务 · 人事",
+   "box": [
+    78,
+    245,
+    300,
+    16
+   ],
+   "size": 8.2,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "B"
+   ],
+   "text": "B",
+   "box": [
+    45,
+    271,
+    24,
+    21
+   ],
+   "size": 11,
+   "bold": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "综合服务区"
+   ],
+   "text": "综合服务区",
+   "box": [
+    78,
+    270,
+    240,
+    20
+   ],
+   "size": 12,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "法务 · 财税 · 政策"
+   ],
+   "text": "法务 · 财税 · 政策",
+   "box": [
+    78,
+    289,
+    300,
+    16
+   ],
+   "size": 8.2,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "C"
+   ],
+   "text": "C",
+   "box": [
+    45,
+    315,
+    24,
+    21
+   ],
+   "size": 11,
+   "bold": true,
+   "align": "center",
+   "valign": "middle",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "多功能厅"
+   ],
+   "text": "多功能厅",
+   "box": [
+    78,
+    314,
+    240,
+    20
+   ],
+   "size": 12,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "发布 · 年会 · 路演"
+   ],
+   "text": "发布 · 年会 · 路演",
+   "box": [
+    78,
+    333,
+    300,
+    16
+   ],
+   "size": 8.2,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "会员企业"
+   ],
+   "text": "会员企业",
+   "box": [
+    45,
+    368,
+    200,
+    20
+   ],
+   "size": 9.5,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "岱川社"
+   ],
+   "text": "岱川社",
+   "box": [
+    56.0,
+    399.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · A 区 · 现代物流"
+   ],
+   "text": "F08 · A 区 · 现代物流",
+   "box": [
+    56.0,
+    429.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "弦野生物医药健康有限公司"
+   ],
+   "text": "弦野生物医药健康有限公司",
+   "box": [
+    56.0,
+    465.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · A 区 · 生物医药"
+   ],
+   "text": "F08 · A 区 · 生物医药",
+   "box": [
+    56.0,
+    495.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "拾屿（虚构）生物检测有限公司"
+   ],
+   "text": "拾屿（虚构）生物检测有限公司",
+   "box": [
+    56.0,
+    531.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · A 区 · 生物医药"
+   ],
+   "text": "F08 · A 区 · 生物医药",
+   "box": [
+    56.0,
+    561.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "澜溪检测"
+   ],
+   "text": "澜溪检测",
+   "box": [
+    56.0,
+    597.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · A 区 · 生物医药"
+   ],
+   "text": "F08 · A 区 · 生物医药",
+   "box": [
+    56.0,
+    627.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "霁野新材料新能源事务所"
+   ],
+   "text": "霁野新材料新能源事务所",
+   "box": [
+    56.0,
+    663.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · A 区 · 绿色能源"
+   ],
+   "text": "F08 · A 区 · 绿色能源",
+   "box": [
+    56.0,
+    693.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "屿野"
+   ],
+   "text": "屿野",
+   "box": [
+    56.0,
+    729.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · B 区 · 生物医药"
+   ],
+   "text": "F08 · B 区 · 生物医药",
+   "box": [
+    56.0,
+    759.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "屿野社"
+   ],
+   "text": "屿野社",
+   "box": [
+    56.0,
+    795.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · B 区 · 专业服务"
+   ],
+   "text": "F08 · B 区 · 专业服务",
+   "box": [
+    56.0,
+    825.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "澈川新材料"
+   ],
+   "text": "澈川新材料",
+   "box": [
+    56.0,
+    861.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · B 区 · 绿色能源"
+   ],
+   "text": "F08 · B 区 · 绿色能源",
+   "box": [
+    56.0,
+    891.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "澈町审计"
+   ],
+   "text": "澈町审计",
+   "box": [
+    56.0,
+    927.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · B 区 · 专业服务"
+   ],
+   "text": "F08 · B 区 · 专业服务",
+   "box": [
+    56.0,
+    957.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "砾川社"
+   ],
+   "text": "砾川社",
+   "box": [
+    426.0,
+    399.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · B 区 · 专业服务"
+   ],
+   "text": "F08 · B 区 · 专业服务",
+   "box": [
+    426.0,
+    429.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "桉序（虚构）新能源新材料有限责任公司"
+   ],
+   "text": "桉序（虚构）新能源新材料有限责任公司",
+   "box": [
+    426.0,
+    465.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · C 区 · 绿色能源"
+   ],
+   "text": "F08 · C 区 · 绿色能源",
+   "box": [
+    426.0,
+    495.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "汀序大数据商行"
+   ],
+   "text": "汀序大数据商行",
+   "box": [
+    426.0,
+    531.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · C 区 · 数字科技"
+   ],
+   "text": "F08 · C 区 · 数字科技",
+   "box": [
+    426.0,
+    561.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "沐溪能源材料（虚构）"
+   ],
+   "text": "沐溪能源材料（虚构）",
+   "box": [
+    426.0,
+    597.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · C 区 · 绿色能源"
+   ],
+   "text": "F08 · C 区 · 绿色能源",
+   "box": [
+    426.0,
+    627.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "沐町（虚构）财税咨询股份有限公司"
+   ],
+   "text": "沐町（虚构）财税咨询股份有限公司",
+   "box": [
+    426.0,
+    663.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · C 区 · 专业服务"
+   ],
+   "text": "F08 · C 区 · 专业服务",
+   "box": [
+    426.0,
+    693.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "素岚绿色能源新材料有限责任公司"
+   ],
+   "text": "素岚绿色能源新材料有限责任公司",
+   "box": [
+    426.0,
+    729.0,
+    330,
+    15.352
+   ],
+   "size": 8.6,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F08 · C 区 · 绿色能源"
+   ],
+   "text": "F08 · C 区 · 绿色能源",
+   "box": [
+    426.0,
+    759.0,
+    330,
+    15
+   ],
+   "size": 7.8,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "行业标识"
+   ],
+   "text": "行业标识",
+   "box": [
+    45,
+    1040,
+    200,
+    18
+   ],
+   "size": 8.4,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "数字科技"
+   ],
+   "text": "数字科技",
+   "box": [
+    55,
+    1059.8,
+    52,
+    12
+   ],
+   "size": 7.6,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "生物医药"
+   ],
+   "text": "生物医药",
+   "box": [
+    125,
+    1059.8,
+    52,
+    12
+   ],
+   "size": 7.6,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "设计创意"
+   ],
+   "text": "设计创意",
+   "box": [
+    195,
+    1059.8,
+    52,
+    12
+   ],
+   "size": 7.6,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "现代物流"
+   ],
+   "text": "现代物流",
+   "box": [
+    265,
+    1059.8,
+    52,
+    12
+   ],
+   "size": 7.6,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "专业服务"
+   ],
+   "text": "专业服务",
+   "box": [
+    335,
+    1059.8,
+    52,
+    12
+   ],
+   "size": 7.6,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "绿色能源"
+   ],
+   "text": "绿色能源",
+   "box": [
+    405,
+    1059.8,
+    52,
+    12
+   ],
+   "size": 7.6,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "会员空间平台 · 楼层索引牌 · 挂墙款 800 × 1200 mm · CMYK · 出血 3 mm"
+   ],
+   "text": "会员空间平台 · 楼层索引牌 · 挂墙款 800 × 1200 mm · CMYK · 出血 3 mm",
+   "box": [
+    45,
+    1120,
+    700,
+    18
+   ],
+   "size": 7.2,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "1:1 实际尺寸 800 × 1200 mm"
+   ],
+   "text": "1:1 实际尺寸 800 × 1200 mm",
+   "box": [
+    45,
+    1150,
+    400,
+    18
+   ],
+   "size": 7.2,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "示例物料：企业名称与楼层编号均为虚构，不对应真实企业或地址。"
+   ],
+   "text": "示例物料：企业名称与楼层编号均为虚构，不对应真实企业或地址。",
+   "box": [
+    45,
+    1172,
+    700,
+    18
+   ],
+   "size": 7.0,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  }
+ ],
+ "meta": {}
+}

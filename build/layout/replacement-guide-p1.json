@@ -1,0 +1,458 @@
+{
+ "w": 210.0,
+ "h": 297.0,
+ "bleed": 3.0,
+ "texts": [
+  {
+   "lines": [
+    "会员空间平台"
+   ],
+   "text": "会员空间平台",
+   "box": [
+    12,
+    5,
+    150,
+    16
+   ],
+   "size": 9,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "铭牌与插槽"
+   ],
+   "text": "铭牌与插槽",
+   "box": [
+    150,
+    4,
+    48,
+    16
+   ],
+   "size": 9,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "单块铭牌 200 × 60 mm：结构与更换步骤"
+   ],
+   "text": "单块铭牌 200 × 60 mm：结构与更换步骤",
+   "box": [
+    12,
+    32,
+    192,
+    16
+   ],
+   "size": 9.7,
+   "bold": true,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "立地牌与挂墙牌共用同一铭牌规格；名录墙 10 列 × 12 行，单块独立插拔。"
+   ],
+   "text": "立地牌与挂墙牌共用同一铭牌规格；名录墙 10 列 × 12 行，单块独立插拔。",
+   "box": [
+    12,
+    50,
+    192,
+    10
+   ],
+   "size": 5.5,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "1:1 正视图（200 × 60 mm）"
+   ],
+   "text": "1:1 正视图（200 × 60 mm）",
+   "box": [
+    5,
+    60,
+    146,
+    10
+   ],
+   "size": 5.6,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "企业名称区 88 × 34 mm"
+   ],
+   "text": "企业名称区 88 × 34 mm",
+   "box": [
+    7,
+    92,
+    84,
+    10
+   ],
+   "size": 6.5,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "F05 · B 区"
+   ],
+   "text": "F05 · B 区",
+   "box": [
+    98,
+    84,
+    100,
+    12
+   ],
+   "size": 7,
+   "bold": true,
+   "align": "right",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "数字科技"
+   ],
+   "text": "数字科技",
+   "box": [
+    98,
+    100,
+    100,
+    10
+   ],
+   "size": 6.0,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "200 mm"
+   ],
+   "text": "200 mm",
+   "box": [
+    158,
+    66,
+    46,
+    9
+   ],
+   "size": 5.6,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "左 6 mm 行业色带 · 中部企业名称区 · 右侧楼层 / 区域与行业"
+   ],
+   "text": "左 6 mm 行业色带 · 中部企业名称区 · 右侧楼层 / 区域与行业",
+   "box": [
+    5,
+    142,
+    190,
+    9
+   ],
+   "size": 5.0,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "剖面示意（厚度 1:1，长度裁断）"
+   ],
+   "text": "剖面示意（厚度 1:1，长度裁断）",
+   "box": [
+    5,
+    154,
+    120,
+    10
+   ],
+   "size": 6.4,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "墙面背板 12 mm"
+   ],
+   "text": "墙面背板 12 mm",
+   "box": [
+    9,
+    164,
+    90,
+    8
+   ],
+   "size": 6,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "铝合金插槽 8 mm（上下两道）"
+   ],
+   "text": "铝合金插槽 8 mm（上下两道）",
+   "box": [
+    9,
+    177,
+    100,
+    8
+   ],
+   "size": 6,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "铭牌 6 mm 基材（亚克力 + 背胶磁条）"
+   ],
+   "text": "铭牌 6 mm 基材（亚克力 + 背胶磁条）",
+   "box": [
+    9,
+    186,
+    110,
+    8
+   ],
+   "size": 6,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#FFFFFF",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "单块插拔，不拆背板"
+   ],
+   "text": "单块插拔，不拆背板",
+   "box": [
+    130,
+    158,
+    70,
+    9
+   ],
+   "size": 6.5,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "更换四步"
+   ],
+   "text": "更换四步",
+   "box": [
+    5,
+    208,
+    100,
+    10
+   ],
+   "size": 7.5,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "步骤 1"
+   ],
+   "text": "步骤 1",
+   "box": [
+    5,
+    221,
+    26,
+    9
+   ],
+   "size": 6.2,
+   "bold": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "沿铭牌上沿缺口下压，向前拔出旧牌"
+   ],
+   "text": "沿铭牌上沿缺口下压，向前拔出旧牌",
+   "box": [
+    36,
+    221,
+    168,
+    10
+   ],
+   "size": 7.2,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "步骤 2"
+   ],
+   "text": "步骤 2",
+   "box": [
+    5,
+    235,
+    26,
+    9
+   ],
+   "size": 6.2,
+   "bold": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "用无水酒精棉片清洁插槽，待干 30 秒"
+   ],
+   "text": "用无水酒精棉片清洁插槽，待干 30 秒",
+   "box": [
+    36,
+    235,
+    168,
+    10
+   ],
+   "size": 7.2,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "步骤 3"
+   ],
+   "text": "步骤 3",
+   "box": [
+    5,
+    249,
+    26,
+    9
+   ],
+   "size": 6.2,
+   "bold": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "新牌对准左上角定位点，推入至卡扣声"
+   ],
+   "text": "新牌对准左上角定位点，推入至卡扣声",
+   "box": [
+    36,
+    249,
+    168,
+    10
+   ],
+   "size": 7.2,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "步骤 4"
+   ],
+   "text": "步骤 4",
+   "box": [
+    5,
+    263,
+    26,
+    9
+   ],
+   "size": 6.2,
+   "bold": true,
+   "align": "center",
+   "valign": "top",
+   "color": "#E8DCC8",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "核对行业色带、楼层号与编号 001–100"
+   ],
+   "text": "核对行业色带、楼层号与编号 001–100",
+   "box": [
+    36,
+    263,
+    168,
+    10
+   ],
+   "size": 7.2,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "会员空间平台 · 替换示意 · A4 · CMYK · 出血 3 mm"
+   ],
+   "text": "会员空间平台 · 替换示意 · A4 · CMYK · 出血 3 mm",
+   "box": [
+    5,
+    287,
+    200,
+    8
+   ],
+   "size": 5.6,
+   "bold": false,
+   "align": "left",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  }
+ ],
+ "meta": {}
+}

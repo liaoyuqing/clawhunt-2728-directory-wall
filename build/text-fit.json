@@ -1,0 +1,1017 @@
+{
+ "C001": {
+  "size": 6.35,
+  "lines": [
+   "知屿健康（虚构）"
+  ],
+  "width": 50.8,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C002": {
+  "size": 6.35,
+  "lines": [
+   "素岚医药工作室"
+  ],
+  "width": 44.45,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C003": {
+  "size": 6.35,
+  "lines": [
+   "知泮人力法务工作室"
+  ],
+  "width": 57.15,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C004": {
+  "size": 4.9389,
+  "lines": [
+   "榆溪（虚构）细胞治",
+   "疗生物股份有限公司"
+  ],
+  "width": 44.45,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C005": {
+  "size": 4.9389,
+  "lines": [
+   "枫屿（虚构）仓储供应链有限责任公司"
+  ],
+  "width": 83.961,
+  "height": 6.519,
+  "size_pt": 14.0,
+  "mode": "shrink"
+ },
+ "C006": {
+  "size": 4.9389,
+  "lines": [
+   "汀序（虚构）商务智",
+   "慧物流有限责任公司"
+  ],
+  "width": 44.45,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C007": {
+  "size": 6.35,
+  "lines": [
+   "澜溪贸易仓储"
+  ],
+  "width": 38.1,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C008": {
+  "size": 4.9389,
+  "lines": [
+   "知泮（虚构）绿色能源",
+   "节能环保股份有限公司"
+  ],
+  "width": 49.389,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C009": {
+  "size": 4.9389,
+  "lines": [
+   "素岚（虚构）细胞治",
+   "疗生物有限责任公司"
+  ],
+  "width": 44.45,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C010": {
+  "size": 6.35,
+  "lines": [
+   "楷町"
+  ],
+  "width": 12.7,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C011": {
+  "size": 6.35,
+  "lines": [
+   "研丘材料能源"
+  ],
+  "width": 38.1,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C012": {
+  "size": 6.35,
+  "lines": [
+   "汀序"
+  ],
+  "width": 12.7,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C013": {
+  "size": 5.6444,
+  "lines": [
+   "屿光精密制造信息有限责任公司"
+  ],
+  "width": 79.022,
+  "height": 7.451,
+  "size_pt": 16.0,
+  "mode": "shrink"
+ },
+ "C014": {
+  "size": 4.9389,
+  "lines": [
+   "珙溪（虚构）精密制造股份有限公司"
+  ],
+  "width": 79.022,
+  "height": 6.519,
+  "size_pt": 14.0,
+  "mode": "shrink"
+ },
+ "C015": {
+  "size": 6.35,
+  "lines": [
+   "榆岚文化视觉"
+  ],
+  "width": 38.1,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C016": {
+  "size": 6.35,
+  "lines": [
+   "陶丘审计人力资源服务部"
+  ],
+  "width": 69.85,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C017": {
+  "size": 6.35,
+  "lines": [
+   "澜序智能物联网"
+  ],
+  "width": 44.45,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C018": {
+  "size": 6.35,
+  "lines": [
+   "弦町节能环保有限公司"
+  ],
+  "width": 63.5,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C019": {
+  "size": 4.9389,
+  "lines": [
+   "青荼（虚构）商务供应链股份有限公司"
+  ],
+  "width": 83.961,
+  "height": 6.519,
+  "size_pt": 14.0,
+  "mode": "shrink"
+ },
+ "C020": {
+  "size": 4.9389,
+  "lines": [
+   "陶丘（虚构）细胞治疗生物医药工作室"
+  ],
+  "width": 83.961,
+  "height": 6.519,
+  "size_pt": 14.0,
+  "mode": "shrink"
+ },
+ "C021": {
+  "size": 6.35,
+  "lines": [
+   "沐溪物联网机器人工作室"
+  ],
+  "width": 69.85,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C022": {
+  "size": 6.35,
+  "lines": [
+   "朴丘"
+  ],
+  "width": 12.7,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C023": {
+  "size": 6.35,
+  "lines": [
+   "澈原人工智能信息有限公司"
+  ],
+  "width": 76.2,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C024": {
+  "size": 6.35,
+  "lines": [
+   "青荼审计教育服务部"
+  ],
+  "width": 57.15,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C025": {
+  "size": 6.35,
+  "lines": [
+   "望岚传媒"
+  ],
+  "width": 25.4,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C026": {
+  "size": 6.35,
+  "lines": [
+   "素岚储能绿色能源事务所"
+  ],
+  "width": 69.85,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C027": {
+  "size": 6.35,
+  "lines": [
+   "霁溪医药"
+  ],
+  "width": 25.4,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C028": {
+  "size": 6.35,
+  "lines": [
+   "淮序（虚构）教育"
+  ],
+  "width": 50.8,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C029": {
+  "size": 6.35,
+  "lines": [
+   "沐町里检测"
+  ],
+  "width": 31.75,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C030": {
+  "size": 4.9389,
+  "lines": [
+   "青荼（虚构）文化传媒",
+   "空间设计股份有限公司"
+  ],
+  "width": 49.389,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C031": {
+  "size": 5.6444,
+  "lines": [
+   "朴丘（虚构）科技云计算有限公司"
+  ],
+  "width": 84.667,
+  "height": 7.451,
+  "size_pt": 16.0,
+  "mode": "shrink"
+ },
+ "C032": {
+  "size": 5.6444,
+  "lines": [
+   "澈原（虚构）人力资源教育研究院"
+  ],
+  "width": 84.667,
+  "height": 7.451,
+  "size_pt": 16.0,
+  "mode": "shrink"
+ },
+ "C033": {
+  "size": 6.35,
+  "lines": [
+   "朴野智能科技有限公司"
+  ],
+  "width": 63.5,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C034": {
+  "size": 6.35,
+  "lines": [
+   "研溪精密制造人工智能研究院"
+  ],
+  "width": 82.55,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C035": {
+  "size": 4.9389,
+  "lines": [
+   "汀岚（虚构）智慧物",
+   "流供应链有限责任公司"
+  ],
+  "width": 49.389,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C036": {
+  "size": 5.6444,
+  "lines": [
+   "拾屿（虚构）财税人力资源事务所"
+  ],
+  "width": 84.667,
+  "height": 7.451,
+  "size_pt": 16.0,
+  "mode": "shrink"
+ },
+ "C037": {
+  "size": 5.6444,
+  "lines": [
+   "霁溪（虚构）物联网云计算工作室"
+  ],
+  "width": 84.667,
+  "height": 7.451,
+  "size_pt": 16.0,
+  "mode": "shrink"
+ },
+ "C038": {
+  "size": 4.9389,
+  "lines": [
+   "屿光（虚构）生物医药",
+   "细胞治疗股份有限公司"
+  ],
+  "width": 49.389,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C039": {
+  "size": 6.35,
+  "lines": [
+   "霁川（虚构）教育人力工作室"
+  ],
+  "width": 82.55,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C040": {
+  "size": 6.35,
+  "lines": [
+   "榆岸审计研究院"
+  ],
+  "width": 44.45,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C041": {
+  "size": 6.35,
+  "lines": [
+   "枫屿物流商务"
+  ],
+  "width": 38.1,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C042": {
+  "size": 4.9389,
+  "lines": [
+   "枫屿（虚构）供应链",
+   "智慧物流股份有限公司"
+  ],
+  "width": 49.389,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C043": {
+  "size": 6.35,
+  "lines": [
+   "澈川（虚构）传媒"
+  ],
+  "width": 50.8,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C044": {
+  "size": 5.6444,
+  "lines": [
+   "桉序（虚构）文化设计有限公司"
+  ],
+  "width": 79.022,
+  "height": 7.451,
+  "size_pt": 16.0,
+  "mode": "shrink"
+ },
+ "C045": {
+  "size": 6.35,
+  "lines": [
+   "霁野数据精密制造"
+  ],
+  "width": 50.8,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C046": {
+  "size": 6.35,
+  "lines": [
+   "榕野设计"
+  ],
+  "width": 25.4,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C047": {
+  "size": 5.6444,
+  "lines": [
+   "栖野视觉文化传媒股份有限公司"
+  ],
+  "width": 79.022,
+  "height": 7.451,
+  "size_pt": 16.0,
+  "mode": "shrink"
+ },
+ "C048": {
+  "size": 6.35,
+  "lines": [
+   "澈町"
+  ],
+  "width": 12.7,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C049": {
+  "size": 6.35,
+  "lines": [
+   "澄屿（虚构）设计文化事务所"
+  ],
+  "width": 82.55,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C050": {
+  "size": 4.9389,
+  "lines": [
+   "枫屿（虚构）新材料",
+   "绿色能源股份有限公司"
+  ],
+  "width": 49.389,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C051": {
+  "size": 6.35,
+  "lines": [
+   "屿野（虚构）人力服务部"
+  ],
+  "width": 69.85,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C052": {
+  "size": 5.6444,
+  "lines": [
+   "栖冶信息数字科技股份有限公司"
+  ],
+  "width": 79.022,
+  "height": 7.451,
+  "size_pt": 16.0,
+  "mode": "shrink"
+ },
+ "C053": {
+  "size": 6.35,
+  "lines": [
+   "研溪物联网数字科技有限公司"
+  ],
+  "width": 82.55,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C054": {
+  "size": 6.35,
+  "lines": [
+   "知泮信息商行"
+  ],
+  "width": 38.1,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C055": {
+  "size": 4.9389,
+  "lines": [
+   "澜町（虚构）文化传媒",
+   "空间设计有限责任公司"
+  ],
+  "width": 49.389,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C056": {
+  "size": 6.35,
+  "lines": [
+   "屿光财税有限责任公司"
+  ],
+  "width": 63.5,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C057": {
+  "size": 6.35,
+  "lines": [
+   "沂町能源环保研究院"
+  ],
+  "width": 57.15,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C058": {
+  "size": 5.6444,
+  "lines": [
+   "栖野（虚构）视觉文化传媒研究院"
+  ],
+  "width": 84.667,
+  "height": 7.451,
+  "size_pt": 16.0,
+  "mode": "shrink"
+ },
+ "C059": {
+  "size": 4.9389,
+  "lines": [
+   "珙溪（虚构）空间设计股份有限公司"
+  ],
+  "width": 79.022,
+  "height": 6.519,
+  "size_pt": 14.0,
+  "mode": "shrink"
+ },
+ "C060": {
+  "size": 4.9389,
+  "lines": [
+   "榆溪（虚构）节能环",
+   "保材料有限责任公司"
+  ],
+  "width": 44.45,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C061": {
+  "size": 6.35,
+  "lines": [
+   "素町科技大数据事务所"
+  ],
+  "width": 63.5,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C062": {
+  "size": 6.35,
+  "lines": [
+   "澜序节能环保新材料事务所"
+  ],
+  "width": 76.2,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C063": {
+  "size": 6.35,
+  "lines": [
+   "枫屿科技软件工作室"
+  ],
+  "width": 57.15,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C064": {
+  "size": 6.35,
+  "lines": [
+   "汀序健康医药研究院"
+  ],
+  "width": 57.15,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C065": {
+  "size": 4.9389,
+  "lines": [
+   "榆岸（虚构）新材料储能股份有限公司"
+  ],
+  "width": 83.961,
+  "height": 6.519,
+  "size_pt": 14.0,
+  "mode": "shrink"
+ },
+ "C066": {
+  "size": 6.35,
+  "lines": [
+   "霁野机器人"
+  ],
+  "width": 31.75,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C067": {
+  "size": 6.35,
+  "lines": [
+   "澜町智能软件"
+  ],
+  "width": 38.1,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C068": {
+  "size": 6.35,
+  "lines": [
+   "澈川财税教育服务部"
+  ],
+  "width": 57.15,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C069": {
+  "size": 6.35,
+  "lines": [
+   "珙溪机器人"
+  ],
+  "width": 31.75,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C070": {
+  "size": 6.35,
+  "lines": [
+   "珙溪社"
+  ],
+  "width": 19.05,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C071": {
+  "size": 4.9389,
+  "lines": [
+   "霁川（虚构）细胞治疗",
+   "生物医药股份有限公司"
+  ],
+  "width": 49.389,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C072": {
+  "size": 6.35,
+  "lines": [
+   "弦野机器人科技"
+  ],
+  "width": 44.45,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C073": {
+  "size": 4.9389,
+  "lines": [
+   "屿野（虚构）科技云计算股份有限公司"
+  ],
+  "width": 83.961,
+  "height": 6.519,
+  "size_pt": 14.0,
+  "mode": "shrink"
+ },
+ "C074": {
+  "size": 4.9389,
+  "lines": [
+   "沂町（虚构）新材料环保有限责任公司"
+  ],
+  "width": 83.961,
+  "height": 6.519,
+  "size_pt": 14.0,
+  "mode": "shrink"
+ },
+ "C075": {
+  "size": 6.35,
+  "lines": [
+   "澈町仓储事务所"
+  ],
+  "width": 44.45,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C076": {
+  "size": 6.35,
+  "lines": [
+   "沂町供应链"
+  ],
+  "width": 31.75,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C077": {
+  "size": 4.9389,
+  "lines": [
+   "澈川（虚构）大数据数字科技研究院"
+  ],
+  "width": 79.022,
+  "height": 6.519,
+  "size_pt": 14.0,
+  "mode": "shrink"
+ },
+ "C078": {
+  "size": 4.9389,
+  "lines": [
+   "霁川（虚构）大数据",
+   "数字科技有限责任公司"
+  ],
+  "width": 49.389,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C079": {
+  "size": 6.35,
+  "lines": [
+   "沐溪（虚构）新材料工作室"
+  ],
+  "width": 76.2,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C080": {
+  "size": 4.9389,
+  "lines": [
+   "沐溪（虚构）设计文化传媒有限公司"
+  ],
+  "width": 79.022,
+  "height": 6.519,
+  "size_pt": 14.0,
+  "mode": "shrink"
+ },
+ "C081": {
+  "size": 4.9389,
+  "lines": [
+   "素町（虚构）绿色能",
+   "源新材料有限责任公司"
+  ],
+  "width": 49.389,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C082": {
+  "size": 6.35,
+  "lines": [
+   "弦野材料节能环保"
+  ],
+  "width": 50.8,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C083": {
+  "size": 6.35,
+  "lines": [
+   "霁溪社"
+  ],
+  "width": 19.05,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C084": {
+  "size": 6.35,
+  "lines": [
+   "岱川云计算物联网有限公司"
+  ],
+  "width": 76.2,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C085": {
+  "size": 6.35,
+  "lines": [
+   "栖野（虚构）教育咨询研究院"
+  ],
+  "width": 82.55,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C086": {
+  "size": 6.35,
+  "lines": [
+   "澜溪检测"
+  ],
+  "width": 25.4,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C087": {
+  "size": 6.35,
+  "lines": [
+   "屿野"
+  ],
+  "width": 12.7,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C088": {
+  "size": 6.35,
+  "lines": [
+   "汀序大数据商行"
+  ],
+  "width": 44.45,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C089": {
+  "size": 5.6444,
+  "lines": [
+   "拾屿（虚构）生物检测有限公司"
+  ],
+  "width": 79.022,
+  "height": 7.451,
+  "size_pt": 16.0,
+  "mode": "shrink"
+ },
+ "C090": {
+  "size": 6.35,
+  "lines": [
+   "砾川社"
+  ],
+  "width": 19.05,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C091": {
+  "size": 4.9389,
+  "lines": [
+   "沐町（虚构）财税咨询股份有限公司"
+  ],
+  "width": 79.022,
+  "height": 6.519,
+  "size_pt": 14.0,
+  "mode": "shrink"
+ },
+ "C092": {
+  "size": 6.35,
+  "lines": [
+   "霁野新材料新能源事务所"
+  ],
+  "width": 69.85,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C093": {
+  "size": 6.35,
+  "lines": [
+   "澈町审计"
+  ],
+  "width": 25.4,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C094": {
+  "size": 5.6444,
+  "lines": [
+   "素岚绿色能源新材料有限责任公司"
+  ],
+  "width": 84.667,
+  "height": 7.451,
+  "size_pt": 16.0,
+  "mode": "shrink"
+ },
+ "C095": {
+  "size": 6.35,
+  "lines": [
+   "岱川社"
+  ],
+  "width": 19.05,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C096": {
+  "size": 6.35,
+  "lines": [
+   "屿野社"
+  ],
+  "width": 19.05,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C097": {
+  "size": 4.9389,
+  "lines": [
+   "桉序（虚构）新能源",
+   "新材料有限责任公司"
+  ],
+  "width": 44.45,
+  "height": 13.039,
+  "size_pt": 14.0,
+  "mode": "wrap"
+ },
+ "C098": {
+  "size": 6.35,
+  "lines": [
+   "弦野生物医药健康有限公司"
+  ],
+  "width": 76.2,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C099": {
+  "size": 6.35,
+  "lines": [
+   "澈川新材料"
+  ],
+  "width": 31.75,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ },
+ "C100": {
+  "size": 6.35,
+  "lines": [
+   "沐溪能源材料（虚构）"
+  ],
+  "width": 63.5,
+  "height": 8.382,
+  "size_pt": 18.0,
+  "mode": "base"
+ }
+}

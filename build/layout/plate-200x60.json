@@ -1,0 +1,80 @@
+{
+ "w": 200.0,
+ "h": 60.0,
+ "bleed": 3.0,
+ "texts": [
+  {
+   "lines": [
+    "栖冶信息数字科技股份有限公司"
+   ],
+   "text": "栖冶信息数字科技股份有限公司",
+   "box": [
+    14.0,
+    13.0,
+    88.0,
+    34.0
+   ],
+   "size": 5.6444,
+   "bold": true,
+   "align": "left",
+   "valign": "middle",
+   "color": "#1F2A44",
+   "tag": "name"
+  },
+  {
+   "lines": [
+    "F05 · A 区"
+   ],
+   "text": "F05 · A 区",
+   "box": [
+    104,
+    13,
+    88,
+    16
+   ],
+   "size": 9.0,
+   "bold": true,
+   "align": "right",
+   "valign": "top",
+   "color": "#1F2A44",
+   "tag": "meta"
+  },
+  {
+   "lines": [
+    "数字科技"
+   ],
+   "text": "数字科技",
+   "box": [
+    104,
+    32,
+    88,
+    13
+   ],
+   "size": 7.2,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  },
+  {
+   "lines": [
+    "037"
+   ],
+   "text": "037",
+   "box": [
+    176,
+    4,
+    20,
+    9
+   ],
+   "size": 5.4,
+   "bold": false,
+   "align": "right",
+   "valign": "top",
+   "color": "#6E7684",
+   "tag": ""
+  }
+ ],
+ "meta": {}
+}

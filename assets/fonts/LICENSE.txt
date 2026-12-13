@@ -1,0 +1,14 @@
+Fonts in this directory
+
+NotoSansSC-Regular.ttf and NotoSansSC-Bold.ttf are subsets of Noto Sans SC,
+distributed under the SIL Open Font License, Version 1.1.
+
+License: https://scripts.sil.org/OFL
+Upstream: https://fonts.google.com/noto/specimen/Noto+Sans+SC
+
+Noto Sans SC is the Google Fonts release of Source Han Sans (思源黑体), so it may be
+used and embedded in commercial print and on-screen work; the subsetting was done
+with fonttools and keeps the glyphs used by this project plus common GB2312 coverage.
+
+The OFL requires that the font not be sold on its own and that modified versions not
+use the reserved font name; these subsets are used only inside this project assets.
